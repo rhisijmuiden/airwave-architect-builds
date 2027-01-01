@@ -1,0 +1,25 @@
+MEUCIA0aIm+4u0WCaVPsgiBWcUap7F8RnwWUNP2nKJFajvRvAiEAnDGf4tBMCi4Q+piZJ9D70OSSx7OkiOv1Leuchz9u5cU=
+{
+  "game": "airwave-architect",
+  "channel": "test",
+  "version": "0.2.0-test.2",
+  "serial": 1798778638,
+  "date": "2027-01-01",
+  "file": "AirwaveArchitect-0.2.0-test.2-Setup.exe",
+  "size": 236362876,
+  "sha256": "72da1c27b074384e635eb7b2ac4371c87e81c5adb8f6a839e34ac155188bdc1d",
+  "notes": {
+    "en": [
+      "The radio base game: rent a building in IJmuiden, Beverwijk or Heemskerk and make your own local station.",
+      "Draw walls, furnish every room and upgrade the radio desk, the equipment and the antennas.",
+      "Hire radio makers, make shows for your audience and earn money with advertising.",
+      "English and Dutch, saving, and updates from the Info screen."
+    ],
+    "nl": [
+      "De radiobasis: huur een pand in IJmuiden, Beverwijk of Heemskerk en maak je eigen lokale omroep.",
+      "Teken muren, richt elke ruimte in en verbeter de radiotafel, de apparatuur en de antennes.",
+      "Neem radiomakers aan, maak programma's voor je publiek en verdien geld met reclame.",
+      "Engels en Nederlands, opslaan, en updates via het scherm Info."
+    ]
+  }
+}
