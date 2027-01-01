@@ -2,7 +2,7 @@
 
 [English](../README.md) · [Handleiding](handleiding.md) · [Downloaden](#downloaden)
 
-Bouw en leid je eigen lokale radio- en televisiestation aan zee. Je begint in een lege loods met € 18.000 en twee vrijwilligers, en groeit uit tot de stem van de hele IJmond. Een gratis spel voor Windows 10 en 11, en voor een Mac met macOS 14 of nieuwer, in het Nederlands en Engels.
+Bouw en leid je eigen lokale radio- en televisiestation aan zee. Je begint in een lege loods met een beetje geld en twee vrijwilligers, en groeit uit tot de stem van de hele IJmond. Een gratis spel voor Windows 10 en 11, en voor een Mac met macOS 14 of nieuwer, in het Nederlands en Engels.
 
 ![Een radiostation in een havenloods](images/station/harbour-shed.webp)
 
@@ -21,7 +21,7 @@ Bouw en leid je eigen lokale radio- en televisiestation aan zee. Je begint in ee
 | ![De tv-studio](images/station/tv-studio.webp) | **Begin met televisie.** Film reportages, bouw een tv-studio en een regiekamer, zend raadsvergaderingen uit en ga op pad met de reportagewagen. |
 | ![Een fusie](images/nl/merger.webp) | **Groei.** Koop een pand of laat zelf bouwen, werk samen met andere stations en fuseer, tot en met de vergunning voor de hele regio. |
 
-Verder zijn er opdrachten buiten het station, sponsors en subsidie, en 32 doelen die je de weg wijzen.
+Verder zijn er opdrachten buiten het station, sponsors en subsidie, en 32 doelen die je de weg wijzen. Kies uit vier moeilijkheidsgraden, of speel creatief, waarbij geld geen rol speelt.
 
 **[Lees de volledige handleiding](handleiding.md)**, met de eerste stappen, alle toetsen, elk onderzoek en wat je doet als er iets misgaat.
 

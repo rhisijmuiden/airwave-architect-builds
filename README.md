@@ -2,7 +2,7 @@
 
 [Nederlands](docs/overzicht.md) · [Manual](docs/manual.md) · [Download](#download)
 
-Build and run your own local radio and television station by the sea. You start in an empty shed with €18,000 and two volunteers, and grow into the voice of the whole IJmond region. A free game for Windows 10 and 11, and for a Mac with macOS 14 or later, in English and Dutch.
+Build and run your own local radio and television station by the sea. You start in an empty shed with a little money and two volunteers, and grow into the voice of the whole IJmond region. A free game for Windows 10 and 11, and for a Mac with macOS 14 or later, in English and Dutch.
 
 ![A radio station in a harbour shed](docs/images/station/harbour-shed.webp)
 
@@ -21,7 +21,7 @@ Build and run your own local radio and television station by the sea. You start 
 | ![The TV studio](docs/images/station/tv-studio.webp) | **Start television.** Film reports, build a TV studio and a control room, broadcast council meetings and drive out with the van. |
 | ![A merger](docs/images/en/merger.webp) | **Grow.** Buy a building or have your own built, work together with other stations and merge, up to the licence for the whole region. |
 
-There are also assignments outside the station, sponsors and subsidy, and 32 goals that show you the way.
+There are also assignments outside the station, sponsors and subsidy, and 32 goals that show you the way. Choose from four levels of difficulty, or play in creative mode, where money plays no role.
 
 **[Read the full manual](docs/manual.md)**, with the first steps, all keys, every research project and what to do when something goes wrong.
 

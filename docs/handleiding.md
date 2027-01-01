@@ -2,7 +2,7 @@
 
 [English version](manual.md) · [Terug naar het overzicht](overzicht.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-Deze handleiding hoort bij testversie 0.5.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
+Deze handleiding hoort bij testversie 0.6.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
 
 **In deze handleiding**
 
@@ -27,7 +27,7 @@ Deze handleiding hoort bij testversie 0.5.0-test.1. Prijzen, tijden en eisen kun
 
 ## 1. Je eerste station in acht stappen
 
-Je begint in januari 2027 met € 18.000 en twee vrijwilligers: één die kan presenteren en één die verstand heeft van techniek. Bijna niemand kent je nog.
+Je begint in januari 2027 met een beetje geld en twee vrijwilligers: één die kan presenteren en één die verstand heeft van techniek. Bijna niemand kent je nog.
 
 **Kies een plaats.** IJmuiden heeft ruime panden voor weinig huur, maar de gebouwen zijn laag en de duinen staan je signaal in de weg. Beverwijk heeft veel winkels die willen adverteren, met minder ruimte voor een hogere huur. In Heemskerk willen veel mensen vrijwilliger zijn, maar het ligt aan de rand van de regio.
 
@@ -46,9 +46,25 @@ Je begint in januari 2027 met € 18.000 en twee vrijwilligers: één die kan pr
 
 ![Een pand kiezen op de kaart](images/nl/new-home.webp)
 
-**Geef je station een naam en kies je publiek.** Je maakt radio voor één leeftijdsgroep. In hoofdstuk 7 staat wat elke groep graag wil.
+**Geef je station een naam.** Verzin zelf een naam of kies een voorstel. Hij komt op de gevel, op de kaart en op je wagens.
 
-![Naam en publiek](images/nl/new-station.webp)
+**Kies de moeilijkheid.** Het verschil zit in het geld waarmee je begint.
+
+| Moeilijkheid | Startgeld |
+|---|---|
+| Makkelijk | € 35.000 |
+| Normaal | € 18.000 |
+| Moeilijk | € 13.000 |
+| Expert | € 10.000 |
+| Creatief | Onbeperkt |
+
+Speel je creatief, dan speelt geld geen rol en kan het station niet failliet gaan. Je kunt dan ook beginnen met al het onderzoek klaar.
+
+![Creatief spelen](images/nl/creative.webp)
+
+**Kies je publiek.** Je maakt radio voor één leeftijdsgroep. In hoofdstuk 7 staat wat elke groep graag wil.
+
+![Naam, moeilijkheid en publiek](images/nl/new-station.webp)
 
 Daarna helpt het spel je in acht stappen op weg. De tijd staat stil tot jij hem start.
 
@@ -74,7 +90,7 @@ Je kunt deze hulp altijd overslaan.
 | Toets | Wat hij doet |
 |---|---|
 | Spatie | Pauze en verder |
-| 1, 2, 3 | Snelheid: een dag duurt ongeveer 15, 5 of 2 seconden |
+| 1 tot en met 5 | Snelheid: een dag duurt 15 minuten, 5 minuten, 1 minuut, 15 seconden of 3 seconden |
 | W, A, S, D of de pijltjes | Beeld verplaatsen |
 | Q, E of slepen met de rechtermuisknop | Beeld draaien |
 | Muiswiel, of twee vingers op een trackpad | Zoomen |
@@ -117,7 +133,7 @@ Materialen zijn er niet alleen voor het oog. Akoestische wanden en akoestisch sc
 - **Vloeren:** beton, vinyl, hout en tapijt. **Plafonds:** kaal, systeemplafond, akoestisch schuim en isolatie.
 - **Meubels:** banken, planten, een keukenblok, een koffieautomaat en nog veel meer, waardoor het station een fijnere plek wordt om te werken.
 - **Verkopen** levert de helft van de prijs op. Met ongedaan maken krijg je alles terug.
-- **Meer ruimte:** huur of koop het deel hiernaast, hoogstens twee keer.
+- **Meer ruimte:** huur of koop het deel hiernaast, hoogstens twee keer. Dichte ruimtes houden hun oude buitenmuur, en die kun je weghalen met het gereedschap voor muren.
 - In een groter station past een groter team.
 
 ## 4. De radiostudio
@@ -226,7 +242,7 @@ Het scherm *Geld* laat zien wat een maand als deze oplevert en kost. Vaste laste
 - **Sponsors** betalen een vast bedrag en vragen er iets voor terug, zoals genoeg luisteraars van een bepaalde leeftijd. Je kunt één contract hebben, plus één voor elke verkoper, met een maximum van vier.
 - **Subsidie** komt van de gemeente. Die kijkt voor het eerst na ongeveer 90 dagen en daarna elk jaar in december: lokaal nieuws telt voor 40%, programma's voor de regio voor 30%, uren in de lucht voor 20% en hulp bij noodsituaties voor 10%.
 
-Is het geld op? De bank leent je één keer € 8.000, en je betaalt € 300 per maand terug. Sta je daarna twee maanden in het rood, dan sluit het station.
+Is het geld op? De bank leent je één keer € 8.000, en je betaalt € 300 per maand terug. Sta je daarna twee maanden in het rood, dan sluit het station. Speel je creatief, dan kan dat niet gebeuren.
 
 ## 10. Opdrachten
 
@@ -253,7 +269,7 @@ De mobiele studio kost € 9.500. Alles behalve de dorpsmarkt vraagt eerst onder
 
 ![De onderzoeken](images/nl/research.webp)
 
-Er zijn vier richtingen, en in elke richting loopt één onderzoek tegelijk. Mensen met de juiste vaardigheid maken het sneller. Stop je een onderzoek, dan krijg je terug wat nog niet is gebruikt. De dagen hieronder gelden bij gewone snelheid.
+Er zijn vier richtingen, en in elke richting loopt één onderzoek tegelijk. Mensen met de juiste vaardigheid maken het sneller. Stop je een onderzoek, dan krijg je terug wat nog niet is gebruikt. De dagen hieronder gelden bij een onderzoekssnelheid van 1×.
 
 ### Techniek
 
@@ -410,7 +426,7 @@ Er zijn 32 doelen, van je eerste studio inrichten tot de regionale vergunning. V
 
 ![Het hoofdmenu](images/nl/menu.webp)
 
-- Het spel slaat zichzelf aan het eind van elke maand op. Bij *Menu* sla je op wanneer je wilt, met een eigen naam.
+- Het spel slaat zichzelf elke vijf minuten op zolang de tijd loopt, en aan het eind van elke maand. Bij *Menu* sla je op wanneer je wilt, met een eigen naam.
 - Bij *Opties* kies je Engels of Nederlands, de grafische kwaliteit, volledig scherm, de grootte van tekst en knoppen, en de volumes.
 - Bij *Info* zoek je naar updates. *Productie* geeft versies die af zijn, *Test* geeft nieuwe dingen als eerste. Testversies bewaren hun opgeslagen spellen apart.
 

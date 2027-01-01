@@ -2,7 +2,7 @@
 
 [Nederlandse versie](handleiding.md) · [Back to the overview](../README.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-This manual belongs to test version 0.5.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
+This manual belongs to test version 0.6.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
 
 **In this manual**
 
@@ -27,7 +27,7 @@ This manual belongs to test version 0.5.0-test.1. Prices, times and demands can 
 
 ## 1. Your first station in eight steps
 
-You begin in January 2027 with €18,000 and two volunteers: one who can present and one who knows technology. Almost nobody knows you yet.
+You begin in January 2027 with a little money and two volunteers: one who can present and one who knows technology. Almost nobody knows you yet.
 
 **Choose a town.** IJmuiden has roomy premises for little rent, but the buildings are low and the dunes stand in the way of your signal. Beverwijk has many shops that want to advertise, with less space for a higher rent. Heemskerk has many people who like to volunteer, but lies at the edge of the region.
 
@@ -46,9 +46,25 @@ You begin in January 2027 with €18,000 and two volunteers: one who can present
 
 ![Choosing premises on the map](images/en/new-home.webp)
 
-**Name your station and choose your audience.** You make radio for one age group. Section 7 explains what each group likes.
+**Name your station.** Make up your own name or pick a suggestion. It goes on the front of your building, on the map and on your vans.
 
-![Name and audience](images/en/new-station.webp)
+**Choose the difficulty.** The levels differ in the money you start with.
+
+| Level | Starting money |
+|---|---|
+| Easy | €35,000 |
+| Normal | €18,000 |
+| Hard | €13,000 |
+| Expert | €10,000 |
+| Creative | No limit |
+
+In creative mode money plays no role and the station cannot go out of business. You can also start with all research finished there.
+
+![Creative mode](images/en/creative.webp)
+
+**Choose your audience.** You make radio for one age group. Section 7 explains what each group likes.
+
+![Name, difficulty and audience](images/en/new-station.webp)
 
 After that the coach takes you through eight steps. Time stands still until you start it.
 
@@ -74,7 +90,7 @@ You can skip the coach at any moment.
 | Key | What it does |
 |---|---|
 | Space | Pause and continue |
-| 1, 2, 3 | Speed: a day takes about 15, 5 or 2 seconds |
+| 1 to 5 | Speed: a day takes 15 minutes, 5 minutes, 1 minute, 15 seconds or 3 seconds |
 | W, A, S, D or the arrows | Move the view |
 | Q, E or drag with the right mouse button | Turn the view |
 | Mouse wheel, or two fingers on a trackpad | Zoom |
@@ -117,7 +133,7 @@ Materials do more than look good. Acoustic walls and foam make a studio sound be
 - **Floors:** concrete, vinyl, wood and carpet. **Ceilings:** bare, tiles, acoustic foam and insulation.
 - **Furniture:** sofas, plants, a kitchen, a coffee machine and much more, which make the station a nicer place to work.
 - **Selling** gives you back half of the price. Undo gives back everything.
-- **More space:** rent or buy the part next door, at most twice.
+- **More space:** rent or buy the part next door, at most twice. Closed rooms keep their old outside wall, which you can take out with the wall tool.
 - A larger station gives room for a larger team.
 
 ## 4. The radio studio
@@ -226,7 +242,7 @@ The *Money* screen shows what a month like this one brings in and costs. Fixed c
 - **Sponsors** pay a fixed amount and ask for something in return, such as enough listeners of an age. You can have one contract, plus one for each ad sales person, with a maximum of four.
 - **Subsidy** comes from the municipality. It is first judged after about 90 days and then every December: local news counts for 40%, programmes for the region for 30%, hours on the air for 20% and help in emergencies for 10%.
 
-Out of money? The bank lends you €8,000 once, and you pay back €300 a month. If you then stay in the red for two months, the station closes.
+Out of money? The bank lends you €8,000 once, and you pay back €300 a month. If you then stay in the red for two months, the station closes. In creative mode this cannot happen.
 
 ## 10. Assignments
 
@@ -253,7 +269,7 @@ The mobile studio costs €9,500. Everything except the village market needs res
 
 ![The research trees](images/en/research.webp)
 
-There are four trees, and each can work on one project at a time. People with the right skill make it faster. When you stop a project you get back the part that was not used. The days below are for normal speed.
+There are four trees, and each can work on one project at a time. People with the right skill make it faster. When you stop a project you get back the part that was not used. The days below are for a research speed of 1×.
 
 ### Engineering
 
@@ -410,7 +426,7 @@ There are 32 goals, from furnishing your first studio to the regional licence. M
 
 ![The main menu](images/en/menu.webp)
 
-- The game saves by itself at the end of every month. Under *Menu* you save whenever you like, under your own name.
+- The game saves by itself every five minutes while time runs, and at the end of every month. Under *Menu* you save whenever you like, under your own name.
 - Under *Options* you choose English or Dutch, the graphics quality, full screen, the size of text and buttons, and the volumes.
 - Under *Info* you look for updates. *Production* gives finished versions, *Test* gives new things first. Test versions keep their saves apart.
 
