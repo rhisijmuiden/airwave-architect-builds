@@ -1,29 +1,29 @@
-MEUCIQD33e0NMNAmEWvLD4VLR7sR9+99xwXN7I4CklP5L0nKRwIgJfgacYsqbNPZFtAT3ziyEtVZ0KbQ4CsixbbflqCUvOc=
+MEUCIQC/GI5Y/Hc3a1dkBtTEdHORvpCaQ7SMThrdsUBzWNSwHQIgUWky0aHXY14LR1y9ph+8lYxO6yEujZ8uiHNHaTNHA9k=
 {
   "game": "airwave-architect",
   "channel": "test",
-  "version": "0.6.0-test.1",
-  "serial": 1798812066,
+  "version": "0.7.0-test.1",
+  "serial": 1798830271,
   "date": "2027-01-01",
-  "file": "AirwaveArchitect-0.6.0-test.1-Setup.exe",
-  "size": 350199057,
-  "sha256": "5f688e6f073293d32bf1addfe4a4cfc3f3e6b1ce7cbbdba28b71735298e60a62",
+  "file": "AirwaveArchitect-0.7.0-test.1-Setup.exe",
+  "size": 426880876,
+  "sha256": "1bf785a69cf9b5ee083518f14e45b85e15630cc748187fe17dc07c43b485dc57",
   "notes": {
     "en": [
-      "People walk with moving legs, and nobody grows into a giant that covers your view any more.",
-      "A day takes 15 minutes at normal speed. Four faster steps follow, up to a day in 3 seconds.",
-      "Choose your difficulty by starting money, or play in creative mode where money plays no role. There you can also start with all research finished.",
-      "Your station's name comes first when you start a new game, with the sign on your building and other suggestions.",
-      "Every screen fits your window again, at every text size. No button falls off the edge.",
-      "Rooms keep their walls when you rent more space. Saved games with missing walls are repaired when you load them."
+      "A rival: once enough people listen, Vuurbaak FM starts. It wants your listeners, your sponsor and your best presenter. Fight back, or take it over.",
+      "Callers on the air, request records and your own weekly chart.",
+      "Much more research, also for the organisation, network, newsroom, AI and your own software. Research now costs time and hardly any money.",
+      "A real map from Haarlem to Alkmaar, more places to start, working together with other stations and one joint regional station.",
+      "More floors with stairs and a lift, rooms without walls, flex desks and many new own models.",
+      "Real-time speed: a minute in the game takes a minute. Lists stay open while the days fly by. Older saves keep working."
     ],
     "nl": [
-      "Mensen lopen met bewegende benen, en niemand groeit nog uit tot een reus die je beeld bedekt.",
-      "Een dag duurt 15 minuten op gewone snelheid. Daarna zijn er vier snellere stappen, tot een dag in 3 seconden.",
-      "Kies je moeilijkheid met je startgeld, of speel in de creatieve modus waar geld geen rol speelt. Daar kun je ook beginnen met al het onderzoek klaar.",
-      "De naam van je station staat nu bovenaan bij een nieuw spel, met het bord op je gevel en andere voorstellen.",
-      "Elk scherm past weer in je venster, bij elke tekstgrootte. Geen knop valt er nog af.",
-      "Ruimtes houden hun muren als je meer ruimte huurt. In opgeslagen spellen komen verdwenen muren terug bij het laden."
+      "Een concurrent: zodra genoeg mensen luisteren begint Vuurbaak FM. Die wil je luisteraars, je sponsor en je beste presentator. Vecht terug, of neem hem over.",
+      "Bellers in de uitzending, verzoekplaten en een eigen wekelijkse hitlijst.",
+      "Veel meer onderzoek, ook voor organisatie, netwerk, redactie, AI en eigen software. Onderzoek kost nu tijd en bijna geen geld meer.",
+      "Een echte kaart van Haarlem tot Alkmaar, meer plekken om te beginnen, samenwerken met andere zenders en samen één streekomroep.",
+      "Meer verdiepingen met trappen en een lift, ruimtes zonder muren, flexplekken en veel nieuwe eigen modellen.",
+      "Echte tijd als snelheid: een minuut in het spel duurt een minuut. Keuzelijsten blijven open terwijl de dagen voorbijvliegen. Oudere saves blijven werken."
     ]
   }
 }
