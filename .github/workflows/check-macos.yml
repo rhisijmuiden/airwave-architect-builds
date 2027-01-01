@@ -57,7 +57,8 @@ jobs:
         timeout-minutes: 6
         run: '"$GAME" --headless -- --run-tests'
       - name: Play the first evening
-        if: inputs.update_from == ''
+        # also after a failed test: the pictures help to find out why
+        if: ${{ !cancelled() && inputs.update_from == '' }}
         timeout-minutes: 10
         run: '"$GAME" -- --ui-play "$PWD/shots" 2>&1 | tee shots/play.txt; exit ${PIPESTATUS[0]}'
       - name: Update itself
