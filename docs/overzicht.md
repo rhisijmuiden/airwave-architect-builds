@@ -14,14 +14,15 @@ Bouw en leid je eigen lokale radio- en televisiestation aan zee. Je begint in ee
 | ![De weg van het geluid](images/nl/tech.webp) | **Laat de techniek werken.** Volg het geluid van de microfoon naar de antenne. Vul rekken, verdeel taken over computers en servers, en let op stroom en warmte. |
 | ![Bereik op de kaart](images/nl/map.webp) | **Zorg dat je te horen bent.** Zet antennes op daken, duinen en torens en zie op de kaart wie je kan ontvangen. Heuvels en hoge gebouwen houden het signaal tegen. |
 | ![Publiek](images/nl/audience.webp) | **Vind je publiek.** Kies een leeftijdsgroep, plan live programma's en geef luisteraars wat ze graag willen. |
+| ![De concurrent](images/nl/rival.webp) | **Versla je concurrent.** Vuurbaak FM wil je luisteraars, je sponsor en je beste presentator. Met bellers, verzoekplaten en een eigen hitlijst houd je mensen bij je. |
 | ![Het team](images/nl/team.webp) | **Leid een team.** Vrijwilligers en betaalde mensen met eigen vaardigheden en een eigen humeur, van presentator tot camera-operator. |
-| ![Onderzoek](images/nl/research.webp) | **Onderzoek nieuwe dingen.** Vier richtingen, van digitaal mengen en je eigen cloud tot robotcamera's. |
+| ![Onderzoek](images/nl/research.webp) | **Onderzoek nieuwe dingen.** Acht richtingen, van digitaal mengen en eigen software tot AI en robotcamera's. |
 | ![De redactie](images/nl/newsroom.webp) | **Breng het nieuws.** Een redactie, een website, sociale media, een app, podcasts, een internetstream en digitale radio. |
 | ![Een stroomstoring en een hack](images/nl/emergency.webp) | **Blijf in de lucht.** Storm, brand, hoogwater, stroomstoringen en hackers: juist dan hebben mensen je nodig. |
 | ![De tv-studio](images/station/tv-studio.webp) | **Begin met televisie.** Film reportages, bouw een tv-studio en een regiekamer, zend raadsvergaderingen uit en ga op pad met de reportagewagen. |
 | ![Een fusie](images/nl/merger.webp) | **Groei.** Koop een pand of laat zelf bouwen, werk samen met andere stations en fuseer, tot en met de vergunning voor de hele regio. |
 
-Verder zijn er opdrachten buiten het station, sponsors en subsidie, en 32 doelen die je de weg wijzen. Kies uit vier moeilijkheidsgraden, of speel creatief, waarbij geld geen rol speelt.
+Verder zijn er opdrachten buiten het station, sponsors en subsidie, en 39 doelen die je de weg wijzen. Kies uit vier moeilijkheidsgraden, of speel creatief, waarbij geld geen rol speelt.
 
 **[Lees de volledige handleiding](handleiding.md)**, met de eerste stappen, alle toetsen, elk onderzoek en wat je doet als er iets misgaat.
 
@@ -42,6 +43,8 @@ Download `AirwaveArchitect-…-Setup.exe`.
 - Het wordt alleen voor je eigen Windows-account geïnstalleerd en heeft geen beheerder nodig.
 
 ### Mac
+
+De nieuwste versie voor een Mac is 0.5.0-test.1. Latere versies zijn voorlopig alleen voor Windows; de Mac volgt later.
 
 Download `AirwaveArchitect-…-macOS.zip`. Het werkt op Macs met een Apple-chip en met een Intel-processor.
 

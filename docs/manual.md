@@ -2,7 +2,7 @@
 
 [Nederlandse versie](handleiding.md) · [Back to the overview](../README.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-This manual belongs to test version 0.6.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
+This manual belongs to test version 0.7.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
 
 **In this manual**
 
@@ -43,6 +43,12 @@ You begin in January 2027 with a little money and two volunteers: one who can pr
 | Floor above the shops | Beverwijk | 15 × 10 m | 15 m | €1,240 |
 | Old school | Heemskerk | 17 × 11 m | 11 m | €1,080 |
 | Clubhouse | Heemskerk | 13 × 9 m | 8 m | €640 |
+| Old chapel, Gerard Doustraat | IJmuiden | 15 × 11 m | 17 m | €900 |
+| Old rescue post | IJmuiden | 12 × 9 m | 9 m | €590 |
+| Corner building with mast, Spaarnestraat | Beverwijk | 15 × 13 m | 7 m | €1,390 |
+| Beach pavilion | Wijk aan Zee | 14 × 9 m | 11 m | €820 |
+| Studio, Anthonie Verherentstraat | Heemskerk | 16 × 10 m | 9 m | €890 |
+| Nursery | Heemskerk | 18 × 12 m | 8 m | €960 |
 
 ![Choosing premises on the map](images/en/new-home.webp)
 
@@ -91,6 +97,8 @@ You can skip the coach at any moment.
 |---|---|
 | Space | Pause and continue |
 | 1 to 5 | Speed: a day takes 15 minutes, 5 minutes, 1 minute, 15 seconds or 3 seconds |
+| 0 | Real time: a minute takes a minute, to build and furnish at ease |
+| Page Up, Page Down | One floor up or down |
 | W, A, S, D or the arrows | Move the view |
 | Q, E or drag with the right mouse button | Turn the view |
 | Mouse wheel, or two fingers on a trackpad | Zoom |
@@ -134,6 +142,9 @@ Materials do more than look good. Acoustic walls and foam make a studio sound be
 - **Furniture:** sofas, plants, a kitchen, a coffee machine and much more, which make the station a nicer place to work.
 - **Selling** gives you back half of the price. Undo gives back everything.
 - **More space:** rent or buy the part next door, at most twice. Closed rooms keep their old outside wall, which you can take out with the wall tool.
+- **Floors:** some buildings have an empty floor you can rent or buy. When the building is yours, you can build on top of it with your own money, a loan or sponsors. The stairs and the lift are placed for you.
+- **Without walls:** most rooms can also be drawn as an area without walls. Only the radio studio, the technical room, the editing room, the TV studio and the control room need walls.
+- **Flex desks:** four places for everybody who has no desk of their own.
 - A larger station gives room for a larger team.
 
 ## 4. The radio studio
@@ -177,6 +188,16 @@ The *Technology* screen shows the way of the sound from the microphone to the an
 
 **Faults.** Things break now and then. A technician prevents faults and repairs them without being asked, faster with a technician's desk.
 
+**Quality.** After research you choose second-hand, professional or top equipment. Cheaper things break more often.
+
+**Internet and energy.** Choose cable, fibre, mobile or satellite internet, with a second line as a backup. Solar panels, a large battery and smart cooling save power.
+
+**Software of your own.** With *Vibecoding* and developers you make your own programs, such as a playout, a news system, television playout and your app. In the shop you sell them once or by the month to other stations. Programs get older, so keep updating.
+
+![The development team](images/en/development.webp)
+
+**AI.** AI can choose music, make voices, shows and news, and help your technician, at a provider or on servers of your own. Listeners trust you less when they hear AI. An honest label takes away most of that.
+
 ## 6. The map: antennas and licences
 
 ![Coverage on the map](images/en/map.webp)
@@ -185,6 +206,7 @@ The map shows where you can be heard. Height counts most: hills, dunes and high 
 
 - **Places:** your own roof, apartment blocks in IJmuiden, Heemskerk and Velserbroek, a dune top, the church tower in Beverwijk, a factory chimney, the water tower in Santpoort and a beach hotel in Wijk aan Zee.
 - **Antennas:** a dipole sends equally far in every direction, stacked dipoles reach further and a directional antenna sends mostly one way.
+- **More transmitters:** relay transmitters fill the gaps, better antennas reach further, and an MPX box that keeps step makes all transmitters play at the same time. In the mast you can also hang a weather station, a camera and a radio link for locations.
 - **Link:** another place needs a link with your studio. An internet line can go anywhere. A radio link needs a free line of sight, or a relay mast. A backup link and a backup transmitter keep you on the air when something fails.
 
 | Licence | Highest antenna | Price | Waiting time |
@@ -215,6 +237,28 @@ You can change your audience, but listeners need about three months to get used 
 
 A show lasts one to four hours and has a style: hits, talk, classics, local or calm music. Most people listen between 7 and 9 in the morning. The rest of the day the computer plays music. A volunteer presents up to 3 hours a day, a paid presenter up to 5. A second studio gives each of them more hours.
 
+### Contact with listeners
+
+These parts appear under *Audience* once you are on the air.
+
+![Callers, request records and the chart](images/en/contact.webp)
+
+- **Callers** talk in your shows. You need a telephone at a radio desk. Older people like to hear them most. With many callers somebody sometimes says something that should not be on the radio; the delay button makes that risk smaller. Now and then a special caller asks for a decision.
+- **Request records** work by telephone, or with a website, social media or an app.
+- **Your own chart** is new every Monday. Choose a record you believe in: if it gets to number one within eight weeks, people know who discovered it.
+
+### The rival
+
+Once about 1,500 people listen to you, a second station starts: Vuurbaak FM. It slowly grows stronger and takes part of your listeners, most of all in the age group it aims at.
+
+![The rival](images/en/rival.webp)
+
+Every few weeks it does something: it wants to buy your best presenter or your sponsor, gives away prizes, copies your show or gossips about you. A mark in the menu shows that you have five days to choose an answer. You can also fight back yourself:
+
+- **A campaign** at their front door makes them weaker.
+- **A radio duel** on the market square. Your best show and your name recognition decide your chance.
+- **Take them over** once their strength is 14% or less, for €16,000. Their listeners then come to you.
+
 ## 8. Your team
 
 ![Your team](images/en/team.webp)
@@ -229,8 +273,12 @@ Everybody has a voice, technology, journalism and selling skill, and a mood. Giv
 | Reporter | Makes news, needs a place at a news desk |
 | Video editor | Turns film into reports, needs an editing desk |
 | Camera operator | Films outside and in the TV studio, needs a camera set |
+| Developer | Makes your own programs |
+| Manager | Gives room for more people, a better mood and faster research |
 
 Volunteers cost nothing. Paid people get a salary every month and can do more.
+
+Who you can hire grows with your research: first volunteers, then paid people, ad sales and managers. On the *Organisation* screen you find courses, campaigns, funds, donors and the choice between a public and a commercial station.
 
 ## 9. Money, sponsors and subsidy
 
@@ -262,6 +310,8 @@ Work outside the station earns money and makes you better known. The people who 
 | Arrival of Saint Nicholas | November | Presenter, camera operator, technician, outside broadcast van | €650 | €700 to €2,400 |
 | Concert by the sea | May to September | Presenter, camera operator, video editor, technician, outside broadcast van | €900 | €800 to €4,800 |
 | Election night | March | Presenter, camera operator, reporter, TV studio | €400 | €900 to €2,200 |
+| Listeners' day | All year | Presenter, ad sales | €900 | €700 to €2,600 |
+| Benefit night | All year | Presenter, technician, ad sales | €1,500 | €1,400 to €5,200 |
 
 The mobile studio costs €9,500. Everything except the village market needs research first.
 
@@ -269,56 +319,147 @@ The mobile studio costs €9,500. Everything except the village market needs res
 
 ![The research trees](images/en/research.webp)
 
-There are four trees, and each can work on one project at a time. People with the right skill make it faster. When you stop a project you get back the part that was not used. The days below are for a research speed of 1×.
+There are eight directions, and in each of them one project can run at a time. People with the right skill make it faster. Research takes time and hardly any money: only AI costs money. The days below are for a research speed of 1×.
 
 ### Engineering
 
-| Project | What it makes possible | Cost | Days | Needed first |
+| Research | What it makes possible | Days | Needed first |
+|---|---|---|---|
+| Digital mixing | A desk that sends commands to an audio core, so one desk can do much more. | 6 | - |
+| Server racks | Real 19-inch servers in place of loose computers. You choose how large they are and which department uses them. | 13 | Digital mixing |
+| Virtual machines | One server does several tasks at the same time, so no core stands still. | 16 | Server racks |
+| Your own cloud | All servers become one pool. You make virtual machines, and when a server fails they move to another. | 21 | Virtual machines |
+| Audio over the network | All sound travels over the network. No more loose preamps and amplifiers for each studio. | 15 | Digital mixing |
+| Automatic switching | When something fails, the backup takes over by itself and much faster. | 8 | - |
+| Remote control | Your technician repairs many faults from home, also in the middle of the night. | 14 | Automatic switching |
+| Emergency power | A generator keeps the station on the air during a long power cut. | 8 | - |
+| Security and backups | A firewall, fast updates and daily backups. Needed as soon as you do more online. | 8 | - |
+| Backups somewhere else | Keep a copy of everything in another building. After an attack you are back much sooner. | 6 | Security and backups |
+| Second-hand equipment | Almost half the price, but it breaks twice as often. | 5 | - |
+| Professional equipment | Costs more, and breaks half as often. | 12 | Digital mixing |
+| The best equipment | Very expensive, almost never broken and a little more economical. | 18 | Professional equipment |
+| Monitoring | Sensors that warn you before something breaks. | 10 | Automatic switching |
+| Using less power | Settings, timers and smarter cooling. Your power costs 15% less. | 11 | Second-hand equipment |
+| Smart cooling | Sensors and a clever thermostat cool only where it is needed. | 9 | Using less power |
+| Solar panels | Panels on the roof that take a part off your power bill. | 13 | Using less power |
+| Large battery | Keeps the station on the air for hours when the power fails. | 12 | Solar panels |
+
+### Antennas and internet
+
+| Research | What it makes possible | Days | Needed first |
+|---|---|---|---|
+| Wifi and sharing internet | Wifi in the whole building. You can also share the internet of a neighbour. | 5 | - |
+| Mobile internet (4G) | A router with a SIM card, as your main connection or as a backup. | 7 | Wifi and sharing internet |
+| Satellite internet | A dish on the roof that works everywhere, also where no cable comes. | 11 | Mobile internet (4G) |
+| Smart network between places (SD-WAN) | Links your studio, antenna sites and mobile studio, and picks another connection at once when one fails. | 13 | Mobile internet (4G) |
+| Transmitters in step (MPX) | One signal for every antenna, exactly at the same time. Then they help each other instead of disturbing each other. | 12 | - |
+| Relay transmitters | A small and cheap transmitter that fills a gap behind dunes or flats. | 7 | Transmitters in step (MPX) |
+| Better antennas | Four antennas above each other, and a panel that aims sharply. | 14 | Transmitters in step (MPX) |
+| More in the mast | A mast can carry more than an antenna: a weather station, or a camera over the region. | 6 | Transmitters in step (MPX) |
+| Radio link for locations | Send sound from any place in the region to your mast, without internet. | 11 | More in the mast |
+
+### Development
+
+| Research | What it makes possible | Days | Needed first |
+|---|---|---|---|
+| Vibe coding | Describe what you want and let AI write the program. Quick, but never without mistakes. | 5 | - |
+| Testing and maintenance | Find the mistakes in your own software before your listeners do. | 5 | Vibe coding |
+| Software shop | Offer your own programs to other stations, for one price. | 9 | Testing and maintenance |
+| Development team | People who make software all day. Each developer can work on a program of their own. | 7 | Vibe coding |
+| Software for radio | Make your own playout for radio, and programs for recording and advertising. | 8 | Vibe coding |
+| Software for the newsroom | Make your own program in which the newsroom writes and publishes. | 7 | Vibe coding, Newsroom |
+| Software for television | Make your own playout for television, and titles and graphics on the screen. | 12 | Software for radio, Camera set |
+| Subscriptions | Stations pay a small amount every month instead of a large amount once. | 7 | Software shop |
+| Updates and customer service | Customers get updates and can ask for help. They stay longer and tell others. | 7 | Software shop |
+
+### AI
+
+| Research | What it makes possible | Costs | Days | Needed first |
 |---|---|---|---|---|
-| Digital mixing | A desk that sends commands to an audio core, so one desk can do much more. | €900 | 12 | - |
-| Server racks | Real 19-inch servers in place of loose computers. You choose how large they are and which department uses them. | €2,200 | 25 | Digital mixing |
-| Virtual machines | One server does several tasks at the same time, so no core stands still. | €4,200 | 40 | Server racks |
-| Your own cloud | All servers become one pool. You make virtual machines, and when a server fails they move to another. | €8,500 | 60 | Virtual machines |
-| Audio over the network | All sound travels over the network. No more loose preamps and amplifiers for each studio. | €3,600 | 35 | Digital mixing |
-| Automatic switching | When something fails, the backup takes over by itself and much faster. | €1,500 | 18 | - |
-| Remote control | Your technician repairs many faults from home, also in the middle of the night. | €2,600 | 28 | Automatic switching |
-| Emergency power | A generator keeps the station on the air during a long power cut. | €1,800 | 20 | - |
-| Security and backups | A firewall, fast updates and daily backups. Needed as soon as you do more online. | €1,600 | 20 | - |
+| AI for music | Picks music that fits the time of day and your listeners. | €1,200 | 12 | Vibe coding |
+| Rules and a label for AI | Say honestly when something was made by AI. Your listeners keep far more trust in you. | €0 | 6 | AI for music |
+| AI voices | Voices for commercials and announcements. | €1,500 | 12 | AI for music |
+| AI radio shows | A made-up presenter for the hours when nobody is in the studio. | €3,200 | 17 | AI voices |
+| AI in the newsroom | Writes first versions and finds stories in long documents. Your reporters check everything. | €2,400 | 15 | AI for music, Newsroom |
+| AI technician | Sees trouble coming, and tells your technician what to do. | €2,800 | 15 | AI for music, Remote control |
+| Own AI servers | Run AI in your own technical room. Very expensive and hungry for power, but without a provider. | €4,000 | 16 | AI for music, Server racks |
+| AI designs your channel | The complete look of your television channel: logos, colours, titles and trailers. | €3,000 | 15 | AI for music, Camera set |
+| AI television shows | Edits, adds pictures and makes whole programmes. | €6,500 | 23 | AI designs your channel |
 
 ### Radio
 
-| Project | What it makes possible | Cost | Days | Needed first |
-|---|---|---|---|---|
-| Acoustic panels | Panels on the wall take the echo out of the studio. | €500 | 8 | - |
-| Podcasts | Conversations people listen to whenever they like, with a table of their own. | €1,300 | 18 | Acoustic panels |
-| Smart night music | The playout chooses music that suits the hour and your audience, also without a presenter. | €900 | 14 | - |
-| Radio on location | Work outside the door: matches, festivals and a mobile studio on wheels. | €1,600 | 20 | - |
-| Internet stream | Listeners on the phone and the computer, also far outside the reach of your antenna. | €1,400 | 18 | - |
-| Digital radio (DAB+) | Clear sound in every new car. You rent a place on the regional network. | €5,200 | 45 | Internet stream |
+| Research | What it makes possible | Days | Needed first |
+|---|---|---|---|
+| Acoustic panels | Panels on the wall take the echo out of the studio. | 4 | - |
+| Podcasts | Conversations people listen to whenever they like, with a table of their own. | 8 | Acoustic panels |
+| Visual radio | A camera in the studio, so that people can watch the radio on their screen. | 9 | Internet stream |
+| Smart night music | The playout chooses music that suits the hour and your audience, also without a presenter. | 6 | - |
+| Callers on the air | Listeners call the studio and talk in your shows. Needs a telephone at the radio desk. | 4 | - |
+| Request records | Listeners ask for a record, and the presenter plays it with a story. | 4 | Callers on the air |
+| Your own chart | A weekly chart that listeners vote for. Young people like it most. | 6 | Request records |
+| Delay button | The show goes out a few seconds later, so a rude word can be cut out in time. | 5 | Callers on the air |
+| Radio on location | Work outside the door: matches, festivals and a mobile studio on wheels. | 9 | - |
+| Internet stream | Listeners on the phone and the computer, also far outside the reach of your antenna. | 8 | - |
+| Digital radio (DAB+) | Clear sound in every new car. You rent a place on the regional network. | 18 | Internet stream |
 
 ### Newsroom and online
 
-| Project | What it makes possible | Cost | Days | Needed first |
-|---|---|---|---|---|
-| Newsroom | News desks, reporters and bulletins every hour. | €700 | 10 | - |
-| News website | Local news that people read all day, with advertising next to it. | €1,500 | 20 | Newsroom |
-| Social media | Short videos and messages. It earns little, but young people get to know you. | €1,200 | 16 | News website |
-| Your own app | Listening, reading and sending a message to the studio in one app. | €3,800 | 36 | News website, Internet stream |
-| News alerts | A message on the phone when something happens. People come back to you more often. | €2,200 | 26 | Your own app |
+| Research | What it makes possible | Days | Needed first |
+|---|---|---|---|
+| Newsroom | News desks, reporters and bulletins every hour. | 5 | - |
+| News website | Local news that people read all day, with advertising next to it. | 9 | Newsroom |
+| Social media | Short videos and messages. It earns little, but young people get to know you. | 7 | News website |
+| Your own app | Work out what the app has to do. After that you make it yourself, or order it from a company. | 5 | News website, Internet stream |
+| News alerts | A message on the phone when something happens. People come back to you more often. | 13 | Your own app |
+| Tip line | People in the area send in tips and photos. More stories, but not everything is true. | 6 | Newsroom |
+| News diary | The newsroom plans ahead, so every reporter gets more done in a day. | 5 | Newsroom |
+| Follow the emergency services | You hear about a fire or an accident as one of the first, and people are better informed in an emergency. | 8 | Newsroom |
+| Press agency | A subscription to ready-made news, which helps a small newsroom most. | 7 | Newsroom |
+| Correspondents | Volunteers in other towns who send you the news from their own street. | 11 | Tip line |
+| Checking facts | Two people look at every story. The chance that a story is wrong is halved. | 10 | News diary |
+| Sports desk | Results and reports of all the clubs. More people listen at the weekend. | 8 | News diary |
+| Reporting with a phone | A phone, a microphone and a grip: reporters send sound and pictures from the spot. | 10 | Follow the emergency services |
+| Newsletter | The news in the mailbox every morning. Older readers like it most. | 7 | News website |
+| Open data | Find stories in the public figures of the municipality. Better news online, and faster investigations. | 13 | Checking facts |
+| Investigative reporting | One reporter works for weeks on one large story. It can make you famous, or an alderman angry. | 16 | Checking facts, Tip line |
+| Elections and live blog | Follow big news minute by minute on your website, and bring the results on election night in March. | 14 | News website, News diary |
 
 ### Television
 
-| Project | What it makes possible | Cost | Days | Needed first |
-|---|---|---|---|---|
-| Text news | News pages that run day and night on local television. | €1,700 | 20 | Newsroom |
-| Camera set | Camera sets to film outside, and your own channel on the cable. | €4,800 | 50 | Text news |
-| Video editing | An editing room in which video editors finish far more reports. | €4,600 | 60 | Camera set |
-| Television studio | A studio with a set and a control room, for programmes with a presenter. | €8,800 | 110 | Video editing |
-| Council meetings on screen | Cameras in the council chamber, so residents can watch along from home. | €5,200 | 60 | Camera set |
-| Outside broadcast van | A van that sends live pictures from anywhere, for matches, concerts and other large assignments. | €4,200 | 65 | Camera set, Radio on location |
-| Playout and archive | The channel runs by itself day and night, and keeps programmes to show them again. | €5,400 | 75 | Video editing |
-| Automatic subtitles | A computer writes along with every word, which older viewers like most. | €3,200 | 50 | Playout and archive |
-| Robot cameras | Cameras that move by themselves, so your camera operators can go out to film. | €7,600 | 95 | Television studio |
+| Research | What it makes possible | Days | Needed first |
+|---|---|---|---|
+| Text news | News pages that run day and night on local television. | 11 | Newsroom |
+| Camera set | Camera sets to film outside, and your own channel on the cable. | 20 | Text news |
+| Video editing | An editing room in which video editors finish far more reports. | 26 | Camera set |
+| Television studio | A studio with a set and a control room, for programmes with a presenter. | 41 | Video editing |
+| Council meetings on screen | Cameras in the council chamber, so residents can watch along from home. | 23 | Camera set |
+| Outside broadcast van | A van that sends live pictures from anywhere, for matches, concerts and other large assignments. | 28 | Camera set, Radio on location |
+| Playout and archive | The channel runs by itself day and night, and keeps programmes to show them again. | 31 | Video editing |
+| Automatic subtitles | A computer writes along with every word, which older viewers like most. | 21 | Playout and archive |
+| Robot cameras | Cameras that move by themselves, so your camera operators can go out to film. | 30 | Television studio |
+
+### Organisation
+
+| Research | What it makes possible | Days | Needed first |
+|---|---|---|---|
+| Commercial work | Somebody who sells advertising, and sponsors who sign an agreement with you. | 5 | - |
+| Sales team | Sellers who help each other. Every extra one brings in more, and there is room for one more sponsor. | 12 | Commercial work |
+| Your own events | A day for your listeners and a benefit night. They bring in money and make you known. | 10 | Commercial work |
+| Watch the competition | Know when a rival is going to do something, and have a better answer ready. | 7 | Commercial work |
+| Marketing | Campaigns with flyers, on buses and across the region, so more people know you. | 8 | Commercial work |
+| Public or commercial | Choose what kind of station you are. It changes what advertisers, the council and donors give you. | 13 | Commercial work |
+| Paid staff | Contracts and salaries. Paid staff make longer shows and are almost never away. | 5 | - |
+| Managers | People who lead others. Your team can grow larger, is happier and finishes research sooner. | 14 | Paid staff |
+| Volunteer policy | Volunteer agreements, clear rules and good coffee. Volunteers are happier, away less often, and more of them stay after a merger. | 6 | - |
+| Training | Courses that make people better at their own work. | 8 | Volunteer policy |
+| All-round training | People can also learn something outside their own work. | 14 | Training |
+| Coffee policy | Good coffee, free for everybody. Every coffee machine does more for the mood, and you can build a coffee bar. | 4 | Volunteer policy |
+| Flexible working | Nobody has a fixed desk any more: volunteers bring a laptop and sit down where there is room. For flex desks and lockers. | 5 | Volunteer policy, Wifi and sharing internet |
+| Donors | Listeners who give a little every month, because they want the station to stay. | 10 | Volunteer policy |
+| Funds and grants | Write a plan and ask a fund for money. The more you do for the municipality, the better your chance. | 8 | - |
+| Working together | Agreements with other stations about sharing news and programmes. The first step towards one station for the region. | 9 | Funds and grants |
+| Beyond the IJmond | Talk with the stations around the IJmond, step by step up to Haarlem and Alkmaar. | 11 | Working together |
+| Programme council (PBO) | People from the municipality who check whether your programmes suit everyone. The council judges you better, and funds say yes more often. | 13 | Working together |
 
 ## 12. Newsroom and online channels
 
@@ -335,6 +476,10 @@ Research *Newsroom*, make the room, place news desks and hire reporters. Two rep
 | Digital radio (DAB+) | Almost the whole region at once | A DAB+ encoder and a fixed amount a month |
 | Podcasts | Few listeners, well-paid advertising | A podcast table and editing |
 | Television | Viewers and more subsidy | See section 14 |
+
+**Stories.** Now and then something happens and you decide: publish now, check first or leave it. Being fast brings more listeners, a mistake costs trust. With a tip line, the emergency services, a news agency and correspondents in other towns you hear more. Your best reporter can also work for weeks on one large investigation.
+
+![A story that asks for a decision](images/en/story.webp)
 
 ## 13. Emergencies, power cuts and hacks
 
@@ -387,7 +532,7 @@ A presenter can have three television programmes at most and cannot be on the ra
 - be heard by 75% of the people in every municipality
 - good news bulletins (50%)
 - four good TV programmes
-- 24,000 viewers a week
+- 33,000 viewers a week
 - council meetings on television
 - on the air 93% of the time
 - 60% name recognition
@@ -398,7 +543,7 @@ The demands are checked every December. After a warning you can lose the licence
 
 ## 15. Moving, building and merging
 
-On the map, under *Premises*, you find other buildings. You can rent, or buy with 20% of the price now and a loan for the rest. Three large buildings suit a station that has grown: the old customs house, the former printworks and the old town hall.
+On the map, under *Premises*, you find other buildings. You can rent, or buy with 20% of the price now and a loan for the rest. Four large buildings suit a station that has grown: the old customs house, the former printworks, the old town hall and a floor on the Handelskade.
 
 ![The old customs house in the evening](images/station/evening.webp)
 
@@ -416,11 +561,15 @@ On the map, under *Premises*, you find other buildings. You can rent, or buy wit
 
 ![Preparing a merger](images/en/merger.webp)
 
+**Beyond the IJmond.** The map runs from Haarlem to Alkmaar. With an agreement you can also place antennas in the municipalities around, such as Uitgeest, Castricum and Bloemendaal, and their people can become listeners.
+
+![Other stations on the map](images/en/neighbours.webp)
+
 ## 16. Goals
 
 ![Your next goal](images/en/goals.webp)
 
-There are 32 goals, from furnishing your first studio to the regional licence. Many bring a bonus. Your next goal is always at the lower left, with a button that takes you to the right screen. You may also ignore them and go your own way.
+There are 39 goals, from furnishing your first studio to the regional licence. Many bring a bonus. Your next goal is always at the lower left, with a button that takes you to the right screen. You may also ignore them and go your own way.
 
 ## 17. Saving, options and updates
 

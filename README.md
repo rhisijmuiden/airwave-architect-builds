@@ -14,14 +14,15 @@ Build and run your own local radio and television station by the sea. You start 
 | ![The way of the sound](docs/images/en/tech.webp) | **Make the technology work.** Follow the sound from the microphone to the antenna. Fill racks, divide tasks over computers and servers, and mind power and heat. |
 | ![Coverage on the map](docs/images/en/map.webp) | **Get heard.** Put antennas on roofs, dunes and towers, and see on the map who can receive you. Hills and high buildings stop the signal. |
 | ![Audience](docs/images/en/audience.webp) | **Find your audience.** Choose an age group, plan live shows and give listeners what they like. |
+| ![The rival](docs/images/en/rival.webp) | **Beat your rival.** Vuurbaak FM wants your listeners, your sponsor and your best presenter. Callers, request records and your own chart keep people with you. |
 | ![The team](docs/images/en/team.webp) | **Lead a team.** Volunteers and paid people with their own skills and mood, from presenter to camera operator. |
-| ![Research](docs/images/en/research.webp) | **Research new things.** Four trees, from digital mixing and your own cloud to robot cameras. |
+| ![Research](docs/images/en/research.webp) | **Research new things.** Eight trees, from digital mixing and your own software to AI and robot cameras. |
 | ![The newsroom](docs/images/en/newsroom.webp) | **Bring the news.** A newsroom, a website, social media, an app, podcasts, an internet stream and digital radio. |
 | ![A power cut and a hack](docs/images/en/emergency.webp) | **Stay on the air.** Storms, fires, high water, power cuts and hackers: that is when people need you most. |
 | ![The TV studio](docs/images/station/tv-studio.webp) | **Start television.** Film reports, build a TV studio and a control room, broadcast council meetings and drive out with the van. |
 | ![A merger](docs/images/en/merger.webp) | **Grow.** Buy a building or have your own built, work together with other stations and merge, up to the licence for the whole region. |
 
-There are also assignments outside the station, sponsors and subsidy, and 32 goals that show you the way. Choose from four levels of difficulty, or play in creative mode, where money plays no role.
+There are also assignments outside the station, sponsors and subsidy, and 39 goals that show you the way. Choose from four levels of difficulty, or play in creative mode, where money plays no role.
 
 **[Read the full manual](docs/manual.md)**, with the first steps, all keys, every research project and what to do when something goes wrong.
 
@@ -42,6 +43,8 @@ Download `AirwaveArchitect-…-Setup.exe`.
 - It installs for your own Windows account only and needs no administrator.
 
 ### Mac
+
+The newest version for a Mac is 0.5.0-test.1. Later versions are for Windows only for now; the Mac follows later.
 
 Download `AirwaveArchitect-…-macOS.zip`. It works on Macs with an Apple chip and with an Intel processor.
 
