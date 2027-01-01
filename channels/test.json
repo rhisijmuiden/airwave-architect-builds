@@ -1,23 +1,29 @@
-MEYCIQCDK2+yuf7/fgGcVaHzYp84/6dHrU5JeAjyvknKHsjyuQIhALfRMbZw4Fj2x/TckEWsE1VLr/tV9eeRDO/YHFXxb5Gs
+MEUCIQD33e0NMNAmEWvLD4VLR7sR9+99xwXN7I4CklP5L0nKRwIgJfgacYsqbNPZFtAT3ziyEtVZ0KbQ4CsixbbflqCUvOc=
 {
   "game": "airwave-architect",
   "channel": "test",
-  "version": "0.5.0-test.1",
-  "serial": 1798800469,
+  "version": "0.6.0-test.1",
+  "serial": 1798812066,
   "date": "2027-01-01",
-  "file": "AirwaveArchitect-0.5.0-test.1-Setup.exe",
-  "size": 350195408,
-  "sha256": "6820b2bf88eb56415510088beea742fb324b7850fba9fadc9ae6807e718850b2",
+  "file": "AirwaveArchitect-0.6.0-test.1-Setup.exe",
+  "size": 350199057,
+  "sha256": "5f688e6f073293d32bf1addfe4a4cfc3f3e6b1ce7cbbdba28b71735298e60a62",
   "notes": {
     "en": [
-      "Airwave Architect now also runs on a Mac with macOS 14 or later, with an Apple chip or an Intel processor. It is the same game and it updates itself from Info, just like on Windows.",
-      "On a Mac you undo with Cmd+Z, sell with Delete, and zoom with two fingers on the trackpad, also on the map.",
-      "On Windows nothing changes. Your saved games still work."
+      "People walk with moving legs, and nobody grows into a giant that covers your view any more.",
+      "A day takes 15 minutes at normal speed. Four faster steps follow, up to a day in 3 seconds.",
+      "Choose your difficulty by starting money, or play in creative mode where money plays no role. There you can also start with all research finished.",
+      "Your station's name comes first when you start a new game, with the sign on your building and other suggestions.",
+      "Every screen fits your window again, at every text size. No button falls off the edge.",
+      "Rooms keep their walls when you rent more space. Saved games with missing walls are repaired when you load them."
     ],
     "nl": [
-      "Airwave Architect draait nu ook op een Mac met macOS 14 of nieuwer, met een Apple-chip of een Intel-processor. Het is hetzelfde spel en het werkt zichzelf bij via Info, net als op Windows.",
-      "Op een Mac maak je ongedaan met Cmd+Z, verkoop je met Delete en zoom je met twee vingers op het trackpad, ook op de kaart.",
-      "Op Windows verandert er niets. Je opgeslagen spellen werken nog."
+      "Mensen lopen met bewegende benen, en niemand groeit nog uit tot een reus die je beeld bedekt.",
+      "Een dag duurt 15 minuten op gewone snelheid. Daarna zijn er vier snellere stappen, tot een dag in 3 seconden.",
+      "Kies je moeilijkheid met je startgeld, of speel in de creatieve modus waar geld geen rol speelt. Daar kun je ook beginnen met al het onderzoek klaar.",
+      "De naam van je station staat nu bovenaan bij een nieuw spel, met het bord op je gevel en andere voorstellen.",
+      "Elk scherm past weer in je venster, bij elke tekstgrootte. Geen knop valt er nog af.",
+      "Ruimtes houden hun muren als je meer ruimte huurt. In opgeslagen spellen komen verdwenen muren terug bij het laden."
     ]
   }
 }
