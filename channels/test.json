@@ -1,31 +1,23 @@
-MEQCIDYuwqkGVhs8htWDLFih03QY1oms/cEIbJDL43yGAh2NAiA5uUuUpEJXCxnE8NLVEXzTIZp3AVzaqY7tQIcWWeMmYg==
+MEYCIQCDK2+yuf7/fgGcVaHzYp84/6dHrU5JeAjyvknKHsjyuQIhALfRMbZw4Fj2x/TckEWsE1VLr/tV9eeRDO/YHFXxb5Gs
 {
   "game": "airwave-architect",
   "channel": "test",
-  "version": "0.4.0-test.1",
-  "serial": 1798795929,
+  "version": "0.5.0-test.1",
+  "serial": 1798800469,
   "date": "2027-01-01",
-  "file": "AirwaveArchitect-0.4.0-test.1-Setup.exe",
-  "size": 350183705,
-  "sha256": "d141b033d8f26a57c885d93e4dd839b51607c56c618221271a934527d9007b8f",
+  "file": "AirwaveArchitect-0.5.0-test.1-Setup.exe",
+  "size": 350195408,
+  "sha256": "6820b2bf88eb56415510088beea742fb324b7850fba9fadc9ae6807e718850b2",
   "notes": {
     "en": [
-      "Television: film reports with a camera set, edit them and bring them to people's homes over the cable. Later you build a TV studio with a set, cameras, lights and a control room.",
-      "Seven TV programmes, from news from the street to an evening talk show, with a week planner, automatic playout and an archive.",
-      "Broadcast the meetings of the city council with a fixed team, and fit out the digital council chamber.",
-      "An outside broadcast van with a live link over 5G or satellite, for the local match, the arrival of Saint Nicholas and a concert by the sea. And election night from your own studio.",
-      "The regional licence: become the one broadcaster of the whole IJmond. Every December you have to show that you still deserve it.",
-      "The game now has sound, and with the headphones at the top you can listen along with your own broadcast.",
-      "New roles: camera operator and video editor. Your saved games still work."
+      "Airwave Architect now also runs on a Mac with macOS 14 or later, with an Apple chip or an Intel processor. It is the same game and it updates itself from Info, just like on Windows.",
+      "On a Mac you undo with Cmd+Z, sell with Delete, and zoom with two fingers on the trackpad, also on the map.",
+      "On Windows nothing changes. Your saved games still work."
     ],
     "nl": [
-      "Televisie: film reportages met een cameraset, monteer ze en breng ze via de kabel bij de mensen thuis. Later bouw je een tv-studio met decor, camera's, licht en een regiekamer.",
-      "Zeven tv-programma's, van nieuws van de straat tot een talkshow in de avond, met een weekplanning, automatische uitzending en een archief.",
-      "Zend de vergaderingen van de gemeenteraad uit met een vast team, en richt de digitale raadzaal in.",
-      "Een reportagewagen met een liveverbinding via 5G of satelliet, voor de streekwedstrijd, de intocht van Sinterklaas en een concert aan zee. En de verkiezingsavond vanuit je eigen studio.",
-      "De regionale vergunning: word de enige omroep van de hele IJmond. Elk jaar in december moet je laten zien dat je hem nog verdient.",
-      "Het spel heeft nu geluid, en met de koptelefoon bovenin luister je mee met je eigen uitzending.",
-      "Nieuwe rollen: camera-operator en videomonteur. Je opgeslagen spellen werken nog."
+      "Airwave Architect draait nu ook op een Mac met macOS 14 of nieuwer, met een Apple-chip of een Intel-processor. Het is hetzelfde spel en het werkt zichzelf bij via Info, net als op Windows.",
+      "Op een Mac maak je ongedaan met Cmd+Z, verkoop je met Delete en zoom je met twee vingers op het trackpad, ook op de kaart.",
+      "Op Windows verandert er niets. Je opgeslagen spellen werken nog."
     ]
   }
 }
