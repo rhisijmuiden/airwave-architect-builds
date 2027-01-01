@@ -1,29 +1,31 @@
-MEUCIQCVSL3ngKUMdp14FAE//okYYaxESyJNSqnYDDOEQjnrkwIgEeBCm+jT4+JdHt+M/yo2sxX9V2BtByCShBLRQwR5NhE=
+MEQCIDYuwqkGVhs8htWDLFih03QY1oms/cEIbJDL43yGAh2NAiA5uUuUpEJXCxnE8NLVEXzTIZp3AVzaqY7tQIcWWeMmYg==
 {
   "game": "airwave-architect",
   "channel": "test",
-  "version": "0.3.0-test.1",
-  "serial": 1798789784,
+  "version": "0.4.0-test.1",
+  "serial": 1798795929,
   "date": "2027-01-01",
-  "file": "AirwaveArchitect-0.3.0-test.1-Setup.exe",
-  "size": 283035139,
-  "sha256": "646054a85b7759bd43706c73b7ea1c372e863309565fd20e7080f0f2d9566b7c",
+  "file": "AirwaveArchitect-0.4.0-test.1-Setup.exe",
+  "size": 350183705,
+  "sha256": "d141b033d8f26a57c885d93e4dd839b51607c56c618221271a934527d9007b8f",
   "notes": {
     "en": [
-      "Newsroom with reporters, bulletins and a focus on radio or online, and new channels: web stream, DAB, podcast and cable text.",
-      "Research that unlocks technology, from server racks to your own cloud with virtual machines.",
-      "Storms, high water, fire, blackouts and hacks, with generators, backups and a mobile studio to stay on the air.",
-      "Sponsors, council subsidy, and buying, building or moving to larger premises.",
-      "Work together with other stations, or merge with them.",
-      "Saves of a very comfortable station open again. Your station from version 0.2.0 goes on."
+      "Television: film reports with a camera set, edit them and bring them to people's homes over the cable. Later you build a TV studio with a set, cameras, lights and a control room.",
+      "Seven TV programmes, from news from the street to an evening talk show, with a week planner, automatic playout and an archive.",
+      "Broadcast the meetings of the city council with a fixed team, and fit out the digital council chamber.",
+      "An outside broadcast van with a live link over 5G or satellite, for the local match, the arrival of Saint Nicholas and a concert by the sea. And election night from your own studio.",
+      "The regional licence: become the one broadcaster of the whole IJmond. Every December you have to show that you still deserve it.",
+      "The game now has sound, and with the headphones at the top you can listen along with your own broadcast.",
+      "New roles: camera operator and video editor. Your saved games still work."
     ],
     "nl": [
-      "Redactie met verslaggevers, nieuwsbulletins en een keuze voor radio of online, en nieuwe kanalen: webstream, DAB, podcast en kabelkrant.",
-      "Onderzoek dat techniek vrijspeelt, van serverracks tot een eigen cloud met virtuele machines.",
-      "Storm, hoogwater, brand, stroomuitval en hacks, met aggregaten, back-ups en een mobiele studio om in de lucht te blijven.",
-      "Sponsors, subsidie van de gemeente, en grotere panden kopen, bouwen of betrekken.",
-      "Werk samen met andere zenders, of fuseer ermee.",
-      "Opgeslagen spellen van een heel comfortabel station openen weer. Je station uit versie 0.2.0 gaat gewoon verder."
+      "Televisie: film reportages met een cameraset, monteer ze en breng ze via de kabel bij de mensen thuis. Later bouw je een tv-studio met decor, camera's, licht en een regiekamer.",
+      "Zeven tv-programma's, van nieuws van de straat tot een talkshow in de avond, met een weekplanning, automatische uitzending en een archief.",
+      "Zend de vergaderingen van de gemeenteraad uit met een vast team, en richt de digitale raadzaal in.",
+      "Een reportagewagen met een liveverbinding via 5G of satelliet, voor de streekwedstrijd, de intocht van Sinterklaas en een concert aan zee. En de verkiezingsavond vanuit je eigen studio.",
+      "De regionale vergunning: word de enige omroep van de hele IJmond. Elk jaar in december moet je laten zien dat je hem nog verdient.",
+      "Het spel heeft nu geluid, en met de koptelefoon bovenin luister je mee met je eigen uitzending.",
+      "Nieuwe rollen: camera-operator en videomonteur. Je opgeslagen spellen werken nog."
     ]
   }
 }
