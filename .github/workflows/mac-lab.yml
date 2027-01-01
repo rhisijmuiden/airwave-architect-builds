@@ -1,0 +1,28 @@
+name: Mac lab
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  try:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, macos-15-intel]
+        args: ["", "--rendering-driver metal", "--rendering-driver vulkan", "--rendering-method mobile", "--rendering-method gl_compatibility"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - run: |
+          f=AirwaveArchitect-0.4.9-test.1-macOS.zip; curl -sSfLO --retry 5 "https://github.com/$GITHUB_REPOSITORY/releases/download/v0.4.9-test.1/$f"; ditto -x -k $f /Applications; rm $f; mkdir shots
+          G="/Applications/Airwave Architect.app/Contents/MacOS/Airwave Architect"
+          "$G" --verbose $ARGS -- --ui-play "$PWD/shots" > shots/play.txt 2>&1 & P=$!
+          for i in $(seq 1 60); do sleep 5; kill -0 $P 2>/dev/null || break; [ $i = 20 ] && { sample $P 3 -file shots/sample1.txt >/dev/null; ps -o %cpu,rss,etime -p $P; }; done
+          if kill -0 $P 2>/dev/null; then sample $P 3 -file shots/sample2.txt > /dev/null; screencapture -x shots/screen.png; kill -9 $P; echo HUNG; else wait $P; echo "exit $?"; fi
+          sleep 10; cp ~/Library/Logs/DiagnosticReports/Airwave* shots/ 2>/dev/null || true
+          grep -v "^Loading\|^ok\|^picture" shots/play.txt | tail -60; grep -c "^ok" shots/play.txt; ls shots
+        shell: bash
+        env:
+          ARGS: ${{ matrix.args }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with: { name: "lab-${{ strategy.job-index }}", path: shots, retention-days: 2 }
