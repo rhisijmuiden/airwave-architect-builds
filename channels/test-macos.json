@@ -1,0 +1,23 @@
+MEUCIQD0uSmdHr1rJ0WlwTdBiEwFylVbEXpbuB9ikSSnp5jddQIgZ5dXwKNIrmTuyqEifiQS/Cfrqi7xqc0tRYh7nWcHQhM=
+{
+  "game": "airwave-architect",
+  "channel": "test",
+  "version": "0.5.0-test.1",
+  "serial": 1798800039,
+  "date": "2027-01-01",
+  "file": "AirwaveArchitect-0.5.0-test.1-macOS.zip",
+  "size": 609532206,
+  "sha256": "6077d3ce3a3c2938c2e5b71b934b79eaac663419aa32ef0d94ddc3d8f250440b",
+  "notes": {
+    "en": [
+      "Airwave Architect now also runs on a Mac with macOS 14 or later, with an Apple chip or an Intel processor. It is the same game and it updates itself from Info, just like on Windows.",
+      "On a Mac you undo with Cmd+Z, sell with Delete, and zoom with two fingers on the trackpad, also on the map.",
+      "On Windows nothing changes. Your saved games still work."
+    ],
+    "nl": [
+      "Airwave Architect draait nu ook op een Mac met macOS 14 of nieuwer, met een Apple-chip of een Intel-processor. Het is hetzelfde spel en het werkt zichzelf bij via Info, net als op Windows.",
+      "Op een Mac maak je ongedaan met Cmd+Z, verkoop je met Delete en zoom je met twee vingers op het trackpad, ook op de kaart.",
+      "Op Windows verandert er niets. Je opgeslagen spellen werken nog."
+    ]
+  }
+}
