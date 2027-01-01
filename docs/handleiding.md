@@ -2,7 +2,7 @@
 
 [English version](manual.md) · [Terug naar het overzicht](overzicht.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-Deze handleiding hoort bij testversie 0.5.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
+Deze handleiding hoort bij testversie 0.6.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
 
 **In deze handleiding**
 
@@ -27,7 +27,7 @@ Deze handleiding hoort bij testversie 0.5.0-test.1. Prijzen, tijden en eisen kun
 
 ## 1. Je eerste station in acht stappen
 
-Je begint in januari 2027 met € 18.000 en twee vrijwilligers: één die kan presenteren en één die verstand heeft van techniek. Bijna niemand kent je nog.
+Je begint in januari 2027 met twee vrijwilligers: één die kan presenteren en één die verstand heeft van techniek. Op het gewone niveau heb je € 18.000. Bijna niemand kent je nog.
 
 **Kies een plaats.** IJmuiden heeft ruime panden voor weinig huur, maar de gebouwen zijn laag en de duinen staan je signaal in de weg. Beverwijk heeft veel winkels die willen adverteren, met minder ruimte voor een hogere huur. In Heemskerk willen veel mensen vrijwilliger zijn, maar het ligt aan de rand van de regio.
 
@@ -47,6 +47,8 @@ Je begint in januari 2027 met € 18.000 en twee vrijwilligers: één die kan pr
 ![Een pand kiezen op de kaart](images/nl/new-home.webp)
 
 **Geef je station een naam en kies je publiek.** Je maakt radio voor één leeftijdsgroep. In hoofdstuk 7 staat wat elke groep graag wil.
+
+**Kies naam en moeilijkheid.** Verzin zelf een naam voor je station of kies een voorstel; hij komt op de gevel. De moeilijkheid bepaalt je startgeld: makkelijk € 35.000, normaal € 18.000, moeilijk € 13.000 en expert € 10.000. In de creatieve modus speelt geld geen rol, en kies je zelf of al het onderzoek vanaf het begin klaar is.
 
 ![Naam en publiek](images/nl/new-station.webp)
 
@@ -74,7 +76,7 @@ Je kunt deze hulp altijd overslaan.
 | Toets | Wat hij doet |
 |---|---|
 | Spatie | Pauze en verder |
-| 1, 2, 3 | Snelheid: een dag duurt ongeveer 15, 5 of 2 seconden |
+| 1 tot en met 5 | Snelheid: een dag duurt 15 minuten, 5 minuten, 1 minuut, 15 seconden of 3 seconden |
 | W, A, S, D of de pijltjes | Beeld verplaatsen |
 | Q, E of slepen met de rechtermuisknop | Beeld draaien |
 | Muiswiel, of twee vingers op een trackpad | Zoomen |

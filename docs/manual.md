@@ -2,7 +2,7 @@
 
 [Nederlandse versie](handleiding.md) · [Back to the overview](../README.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-This manual belongs to test version 0.5.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
+This manual belongs to test version 0.6.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
 
 **In this manual**
 
@@ -27,7 +27,7 @@ This manual belongs to test version 0.5.0-test.1. Prices, times and demands can 
 
 ## 1. Your first station in eight steps
 
-You begin in January 2027 with €18,000 and two volunteers: one who can present and one who knows technology. Almost nobody knows you yet.
+You begin in January 2027 with two volunteers: one who can present and one who knows technology. At normal difficulty you have €18,000. Almost nobody knows you yet.
 
 **Choose a town.** IJmuiden has roomy premises for little rent, but the buildings are low and the dunes stand in the way of your signal. Beverwijk has many shops that want to advertise, with less space for a higher rent. Heemskerk has many people who like to volunteer, but lies at the edge of the region.
 
@@ -47,6 +47,8 @@ You begin in January 2027 with €18,000 and two volunteers: one who can present
 ![Choosing premises on the map](images/en/new-home.webp)
 
 **Name your station and choose your audience.** You make radio for one age group. Section 7 explains what each group likes.
+
+**Choose a name and difficulty.** Make up a name for your station or pick a suggestion; it goes on the front of the building. The difficulty sets your starting money: easy €35,000, normal €18,000, hard €13,000 and expert €10,000. In creative mode money plays no role, and you choose whether all research is finished from the start.
 
 ![Name and audience](images/en/new-station.webp)
 
@@ -74,7 +76,7 @@ You can skip the coach at any moment.
 | Key | What it does |
 |---|---|
 | Space | Pause and continue |
-| 1, 2, 3 | Speed: a day takes about 15, 5 or 2 seconds |
+| 1 to 5 | Speed: a day takes 15 minutes, 5 minutes, 1 minute, 15 seconds or 3 seconds |
 | W, A, S, D or the arrows | Move the view |
 | Q, E or drag with the right mouse button | Turn the view |
 | Mouse wheel, or two fingers on a trackpad | Zoom |
