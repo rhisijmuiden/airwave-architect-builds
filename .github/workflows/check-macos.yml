@@ -10,6 +10,9 @@ on:
       version:
         description: "Version, for example 0.5.0-test.1"
         required: true
+      sha256:
+        description: "SHA-256 the zip must have (publish.ps1 gives the signed one)"
+        default: ""
       update_from:
         description: "Older version that has to update itself to this one (leave empty for the normal check)"
         default: ""
@@ -24,14 +27,16 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # an Apple chip and an Intel processor
-        os: [macos-26, macos-15-intel]
+        # an Apple chip and an Intel processor. The virtual graphics card of the Intel machine cannot draw the game (Metal stops it
+        # while starting), so everything with a picture, and with that the update, runs on the Apple chip only.
+        os: ${{ fromJSON(inputs.update_from && '["macos-26"]' || '["macos-26", "macos-15-intel"]') }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     env:
       # as data, never pasted into the scripts
       VERSION: ${{ inputs.version }}
       FROM: ${{ inputs.update_from }}
+      SHA: ${{ inputs.sha256 }}
       APP: /Applications/Airwave Architect.app
       GAME: /Applications/Airwave Architect.app/Contents/MacOS/Airwave Architect
     steps:
@@ -43,6 +48,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/dl" shots; cd "$RUNNER_TEMP/dl"
           curl -sSfLO --retry 5 --retry-all-errors "$base/$f"; curl -sSfLO --retry 5 --retry-all-errors "$base/$f.sha256"
           shasum -a 256 -c "$f.sha256"
+          [ -z "$SHA" ] || [ "$(shasum -a 256 "$f" | cut -d" " -f1)" = "$SHA" ] || { echo "Not the signed file"; exit 1; }
           ditto -x -k "$f" /Applications; rm "$f"; ls -la "$APP/Contents/MacOS"
       - name: Signature and processors
         run: |
@@ -58,7 +64,7 @@ jobs:
         run: '"$GAME" --headless -- --run-tests'
       - name: Play the first evening
         # also after a failed test: the pictures help to find out why
-        if: ${{ !cancelled() && inputs.update_from == '' }}
+        if: ${{ !cancelled() && inputs.update_from == '' && matrix.os == 'macos-26' }}
         timeout-minutes: 10
         run: '"$GAME" -- --ui-play "$PWD/shots" 2>&1 | tee shots/play.txt; exit ${PIPESTATUS[0]}'
       - name: Update itself
