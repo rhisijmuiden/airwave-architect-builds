@@ -1,0 +1,89 @@
+name: Check macOS
+
+# Tries the macOS app of a release on real Macs: the download, the signature, all tests, and the first evening played with a simulated mouse.
+# publish.ps1 of the game starts it and only lets players have the version when it is green. It changes nothing and needs no secrets.
+# With "update from" it installs that older version instead and lets the game update itself to the newest one.
+# The source of this file is installer/check-macos.yml in the repository of the game.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, for example 0.5.0-test.1"
+        required: true
+      update_from:
+        description: "Older version that has to update itself to this one (leave empty for the normal check)"
+        default: ""
+
+run-name: ${{ inputs.update_from && format('Update {0} to {1}', inputs.update_from, inputs.version) || format('Check {0}', inputs.version) }}
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        # an Apple chip and an Intel processor
+        os: [macos-26, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    env:
+      # as data, never pasted into the scripts
+      VERSION: ${{ inputs.version }}
+      FROM: ${{ inputs.update_from }}
+      APP: /Applications/Airwave Architect.app
+      GAME: /Applications/Airwave Architect.app/Contents/MacOS/Airwave Architect
+    steps:
+      - name: Download and unpack
+        run: |
+          set -euo pipefail
+          for v in "$VERSION" ${FROM:+"$FROM"}; do [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-test\.[0-9]+)?$ ]] || { echo "Not a version: $v"; exit 1; }; done
+          v="${FROM:-$VERSION}"; f="AirwaveArchitect-$v-macOS.zip"; base="https://github.com/$GITHUB_REPOSITORY/releases/download/v$v"
+          mkdir -p "$RUNNER_TEMP/dl" shots; cd "$RUNNER_TEMP/dl"
+          curl -sSfLO --retry 5 --retry-all-errors "$base/$f"; curl -sSfLO --retry 5 --retry-all-errors "$base/$f.sha256"
+          shasum -a 256 -c "$f.sha256"
+          ditto -x -k "$f" /Applications; rm "$f"; ls -la "$APP/Contents/MacOS"
+      - name: Signature and processors
+        run: |
+          set -euo pipefail
+          sw_vers; uname -m; system_profiler SPDisplaysDataType | head -20
+          codesign --verify --deep --strict --verbose=2 "$APP"; codesign -d --entitlements - --verbose=2 "$APP" 2>&1 | head -40
+          lipo -archs "$GAME"; plutil -p "$APP/Contents/Info.plist" | grep -E 'Version|Identifier'
+          for a in arm64 x86_64; do vtool -show-build "$APP/Contents/Resources/data_AirwaveArchitect_macos_$a/libcoreclr.dylib" | grep -E 'platform|minos|version' || true; done
+          spctl -a -vv "$APP" || echo 'Not notarized, so the first start needs Open Anyway in System Settings'
+      - name: Tests in the app
+        if: inputs.update_from == ''
+        timeout-minutes: 6
+        run: '"$GAME" --headless -- --run-tests'
+      - name: Play the first evening
+        if: inputs.update_from == ''
+        timeout-minutes: 10
+        run: '"$GAME" -- --ui-play "$PWD/shots" 2>&1 | tee shots/play.txt; exit ${PIPESTATUS[0]}'
+      - name: Update itself
+        if: inputs.update_from != ''
+        timeout-minutes: 12
+        run: |
+          set -euo pipefail
+          version() { plutil -extract CFBundleVersion raw "$APP/Contents/Info.plist"; }
+          echo "Installed: $(version)"; want="${VERSION/-test/}"; [[ "$VERSION" == *-* ]] || want="$VERSION.0"
+          # opened the way a player does, so the update has to survive the end of the game
+          open -n "$APP" --args -- --ui-update "$PWD/shots"
+          for i in $(seq 1 120); do sleep 5; [ "$(version 2>/dev/null || true)" = "$want" ] && break; done
+          echo "Installed: $(version)"; [ "$(version)" = "$want" ]
+          for i in $(seq 1 12); do sleep 5; pgrep -f "$GAME" && break; done
+          ps -axo pid,command | grep -F "$GAME" | grep -v grep
+          ! ps -axo command | grep -F "$GAME" | grep -v grep | grep -q -- --update-failed
+          codesign --verify --deep --strict "$APP"; [ -z "$(ls -A /Applications | grep '^.airwave-update-' || true)" ]
+          sleep 10; screencapture -x shots/after-update.png || true
+          pkill -f "$GAME" || true
+      - name: What the game wrote down
+        if: failure()
+        run: tail -n 80 "$HOME/Library/Application Support/Airwave Architect/logs/godot.log" || true; ls -t "$HOME/Library/Logs/DiagnosticReports" 2>/dev/null | head; cat "$(ls -t "$HOME"/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -1)" 2>/dev/null | head -c 6000 || true
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: pictures-${{ matrix.os }}
+          path: shots
+          if-no-files-found: ignore
+          retention-days: 7
