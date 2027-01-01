@@ -1,6 +1,6 @@
 # Airwave Architect: downloads
 
-Build and run your own local radio station. A free game for Windows 10 and 11. This repository only holds finished builds; the updates in the game come from here.
+Build and run your own local radio and television station. A free game for Windows 10 and 11. This repository only holds finished builds; the updates in the game come from here.
 
 **Test version:** take the newest `AirwaveArchitect-…-Setup.exe` from [Releases](https://github.com/rhisijmuiden/airwave-architect-builds/releases). There is no finished version yet, so expect mistakes.
 
