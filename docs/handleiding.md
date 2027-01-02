@@ -2,7 +2,7 @@
 
 [English version](manual.md) · [Terug naar het overzicht](overzicht.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-Deze handleiding hoort bij testversie 0.6.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
+Deze handleiding hoort bij testversie 0.7.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
 
 **In deze handleiding**
 
@@ -43,6 +43,12 @@ Je begint in januari 2027 met een beetje geld en twee vrijwilligers: één die k
 | Verdieping boven de winkels | Beverwijk | 15 × 10 m | 15 m | € 1.240 |
 | Oude school | Heemskerk | 17 × 11 m | 11 m | € 1.080 |
 | Clubhuis | Heemskerk | 13 × 9 m | 8 m | € 640 |
+| Oud kerkje, Gerard Doustraat | IJmuiden | 15 × 11 m | 17 m | € 900 |
+| Oude reddingspost | IJmuiden | 12 × 9 m | 9 m | € 590 |
+| Hoekpand met mast, Spaarnestraat | Beverwijk | 15 × 13 m | 7 m | € 1.390 |
+| Strandpaviljoen | Wijk aan Zee | 14 × 9 m | 11 m | € 820 |
+| Studio, Anthonie Verherentstraat | Heemskerk | 16 × 10 m | 9 m | € 890 |
+| Kwekerij | Heemskerk | 18 × 12 m | 8 m | € 960 |
 
 ![Een pand kiezen op de kaart](images/nl/new-home.webp)
 
@@ -91,6 +97,8 @@ Je kunt deze hulp altijd overslaan.
 |---|---|
 | Spatie | Pauze en verder |
 | 1 tot en met 5 | Snelheid: een dag duurt 15 minuten, 5 minuten, 1 minuut, 15 seconden of 3 seconden |
+| 0 | Echte tijd: een minuut duurt een minuut, om rustig te bouwen en in te richten |
+| Page Up, Page Down | Een verdieping omhoog of omlaag |
 | W, A, S, D of de pijltjes | Beeld verplaatsen |
 | Q, E of slepen met de rechtermuisknop | Beeld draaien |
 | Muiswiel, of twee vingers op een trackpad | Zoomen |
@@ -134,6 +142,9 @@ Materialen zijn er niet alleen voor het oog. Akoestische wanden en akoestisch sc
 - **Meubels:** banken, planten, een keukenblok, een koffieautomaat en nog veel meer, waardoor het station een fijnere plek wordt om te werken.
 - **Verkopen** levert de helft van de prijs op. Met ongedaan maken krijg je alles terug.
 - **Meer ruimte:** huur of koop het deel hiernaast, hoogstens twee keer. Dichte ruimtes houden hun oude buitenmuur, en die kun je weghalen met het gereedschap voor muren.
+- **Verdiepingen:** sommige panden hebben een lege verdieping die je kunt huren of kopen. Is het pand van jou, dan kun je erbovenop bouwen met eigen geld, een lening of sponsors. De trap en de lift komen er vanzelf bij.
+- **Zonder muren:** de meeste ruimtes kun je ook tekenen als een gebied zonder muren. Alleen de radiostudio, de technische ruimte, de montageruimte, de tv-studio en de regiekamer hebben muren nodig.
+- **Flexplekken:** vier plekken voor iedereen die geen eigen bureau heeft.
 - In een groter station past een groter team.
 
 ## 4. De radiostudio
@@ -177,6 +188,16 @@ Het scherm *Techniek* laat de weg van het geluid zien, van de microfoon tot de a
 
 **Storingen.** Er gaat weleens iets stuk. Een technicus voorkomt storingen en lost ze uit zichzelf op, sneller met een technicustafel.
 
+**Kwaliteit.** Na onderzoek kies je tweedehands, professionele of topapparatuur. Goedkope spullen gaan vaker stuk.
+
+**Internet en energie.** Kies internet via de kabel, glasvezel, mobiel of satelliet, met een tweede lijn als reserve. Zonnepanelen, een grote batterij en slimme koeling sparen stroom.
+
+**Eigen software.** Met *Vibecoding* en ontwikkelaars maak je eigen programma's, zoals een playout, een nieuwssysteem, een tv-playout en je app. In de winkel verkoop je ze eenmalig of per maand aan andere omroepen. Programma's verouderen, dus blijf ze bijwerken.
+
+![Het ontwikkelteam](images/nl/development.webp)
+
+**AI.** AI kan muziek kiezen, stemmen, programma's en nieuws maken en je technicus helpen, bij een aanbieder of op eigen servers. Luisteraars vertrouwen je minder als ze AI horen. Een eerlijk label neemt het grootste deel daarvan weg.
+
 ## 6. De kaart: antennes en vergunningen
 
 ![Bereik op de kaart](images/nl/map.webp)
@@ -185,6 +206,7 @@ Op de kaart zie je waar je te horen bent. Hoogte telt het meest: heuvels, duinen
 
 - **Plekken:** je eigen dak, flats in IJmuiden, Heemskerk en Velserbroek, een duintop, de kerktoren in Beverwijk, een fabrieksschoorsteen, de watertoren in Santpoort en een strandhotel in Wijk aan Zee.
 - **Antennes:** een dipool zendt naar alle kanten even ver, gestapelde dipolen komen verder en een richtantenne zendt vooral één kant op.
+- **Meer zenders:** steunzenders vullen de gaten op, betere antennes komen verder, en met een MPX-kast die gelijkloopt spelen alle zenders precies tegelijk. In de mast kun je ook een weerstation, een camera en een locatieset hangen.
 - **Verbinding:** een andere plek heeft een verbinding met je studio nodig. Een internetlijn kan overal. Een straalverbinding heeft vrij zicht nodig, of een tussenmast. Met een reserveverbinding en een reservezender blijf je in de lucht als er iets uitvalt.
 
 | Vergunning | Hoogste antenne | Prijs | Wachttijd |
@@ -215,6 +237,28 @@ Je kunt van publiek wisselen, maar luisteraars hebben ongeveer drie maanden nodi
 
 Een programma duurt één tot vier uur en heeft een stijl: hits, praatprogramma, klassiekers, lokaal of rustige muziek. De meeste mensen luisteren tussen 7 en 9 uur 's ochtends. In de andere uren speelt de computer muziek. Een vrijwilliger presenteert hoogstens 3 uur per dag, een betaalde presentator 5. Met een tweede studio krijgt elk van hen meer uren.
 
+### Contact met luisteraars
+
+Deze delen verschijnen bij *Publiek* zodra je in de lucht bent.
+
+![Bellers, verzoekplaten en de hitlijst](images/nl/contact.webp)
+
+- **Bellers** praten mee in je programma's. Je hebt een telefoon op een radiotafel nodig. Vooral oudere mensen horen ze graag. Met veel bellers zegt iemand soms iets wat niet op de radio hoort; de vertragingsknop maakt dat risico kleiner. Af en toe vraagt een bijzondere beller om een beslissing.
+- **Verzoekplaten** komen binnen via de telefoon, of via een website, sociale media of een app.
+- **Je eigen hitlijst** is elke maandag nieuw. Kies een plaat waar jij in gelooft: staat die binnen acht weken op nummer één, dan weten mensen wie hem ontdekt heeft.
+
+### De concurrent
+
+Zodra ongeveer 1.500 mensen naar je luisteren, begint er een tweede zender: Vuurbaak FM. Die wordt langzaam sterker en pakt een deel van je luisteraars, vooral in de leeftijdsgroep waar hij zich op richt.
+
+![De concurrent](images/nl/rival.webp)
+
+Om de paar weken doet hij iets: hij wil je beste presentator of je sponsor wegkopen, geeft prijzen weg, doet je programma na of roddelt over je. Een teken in het menu laat zien dat je vijf dagen hebt om een antwoord te kiezen. Je kunt ook zelf terugvechten:
+
+- **Een campagne** voor hun deur maakt ze zwakker.
+- **Een radioduel** op het marktplein. Je beste programma en je naamsbekendheid bepalen je kans.
+- **Overnemen** kan zodra hun sterkte 14% of lager is, voor € 16.000. Hun luisteraars komen dan naar jou.
+
 ## 8. Je team
 
 ![Je team](images/nl/team.webp)
@@ -229,8 +273,12 @@ Iedereen heeft vaardigheden in stem, techniek, journalistiek en verkoop, en een 
 | Redacteur | Maakt nieuws, heeft een plek aan een redactietafel nodig |
 | Videomonteur | Maakt reportages van wat er is gefilmd, heeft een montagetafel nodig |
 | Camera-operator | Filmt buiten en in de tv-studio, heeft een cameraset nodig |
+| Ontwikkelaar | Maakt je eigen programma's voor de computer |
+| Manager | Zorgt voor plek voor meer mensen, een betere sfeer en sneller onderzoek |
 
 Vrijwilligers kosten niets. Betaalde mensen krijgen elke maand salaris en kunnen meer.
+
+Wie je kunt aannemen groeit met je onderzoek mee: eerst vrijwilligers, daarna betaalde mensen, advertentieverkoop en managers. Op het scherm *Organisatie* vind je cursussen, campagnes, fondsen, donateurs en de keuze tussen een publieke omroep en een commercieel station.
 
 ## 9. Geld, sponsors en subsidie
 
@@ -262,6 +310,8 @@ Werk buiten het station levert geld op en maakt je bekender. De mensen die meega
 | Intocht van Sinterklaas | November | Presentator, camera-operator, technicus, reportagewagen | € 650 | € 700 tot € 2.400 |
 | Concert aan zee | Mei tot en met september | Presentator, camera-operator, videomonteur, technicus, reportagewagen | € 900 | € 800 tot € 4.800 |
 | Verkiezingsavond | Maart | Presentator, camera-operator, redacteur, tv-studio | € 400 | € 900 tot € 2.200 |
+| Luisteraarsdag | Hele jaar | Presentator, advertentieverkoop | € 900 | € 700 tot € 2.600 |
+| Benefietavond | Hele jaar | Presentator, technicus, advertentieverkoop | € 1.500 | € 1.400 tot € 5.200 |
 
 De mobiele studio kost € 9.500. Alles behalve de dorpsmarkt vraagt eerst onderzoek.
 
@@ -269,56 +319,147 @@ De mobiele studio kost € 9.500. Alles behalve de dorpsmarkt vraagt eerst onder
 
 ![De onderzoeken](images/nl/research.webp)
 
-Er zijn vier richtingen, en in elke richting loopt één onderzoek tegelijk. Mensen met de juiste vaardigheid maken het sneller. Stop je een onderzoek, dan krijg je terug wat nog niet is gebruikt. De dagen hieronder gelden bij een onderzoekssnelheid van 1×.
+Er zijn acht richtingen, en in elke richting loopt één onderzoek tegelijk. Mensen met de juiste vaardigheid maken het sneller. Onderzoek kost tijd en bijna geen geld: alleen AI kost geld. De dagen hieronder gelden bij een onderzoekssnelheid van 1×.
 
 ### Techniek
 
+| Onderzoek | Wat het mogelijk maakt | Dagen | Eerst nodig |
+|---|---|---|---|
+| Digitaal mengen | Een paneel dat opdrachten naar een audiokern stuurt, zodat één tafel veel meer kan. | 6 | - |
+| Serverrekken | Echte 19-inchservers in plaats van losse computers. Je kiest hoe groot ze zijn en welke afdeling ze gebruikt. | 13 | Digitaal mengen |
+| Virtuele machines | Eén server doet meerdere taken tegelijk, zodat geen kern stilstaat. | 16 | Serverrekken |
+| Je eigen cloud | Alle servers vormen samen één geheel. Je maakt virtuele machines, en valt een server uit, dan verhuizen ze naar een andere. | 21 | Virtuele machines |
+| Audio over het netwerk | Al het geluid loopt over het netwerk. Losse voorversterkers en versterkers per studio zijn dan niet meer nodig. | 15 | Digitaal mengen |
+| Automatisch omschakelen | Valt er iets uit, dan neemt de reserve het vanzelf en veel sneller over. | 8 | - |
+| Beheer op afstand | Je technicus lost veel storingen vanuit huis op, ook midden in de nacht. | 14 | Automatisch omschakelen |
+| Noodstroom | Een aggregaat houdt je station in de lucht bij een lange stroomstoring. | 8 | - |
+| Beveiliging en back-ups | Een firewall, snelle updates en dagelijkse back-ups. Nodig zodra je meer online doet. | 8 | - |
+| Back-ups buiten de deur | Bewaar een kopie van alles in een ander gebouw. Na een aanval ben je veel sneller terug. | 6 | Beveiliging en back-ups |
+| Tweedehands apparatuur | Bijna de helft van de prijs, maar het gaat twee keer zo vaak stuk. | 5 | - |
+| Professionele apparatuur | Kost meer, en gaat half zo vaak stuk. | 12 | Digitaal mengen |
+| Topapparatuur | Heel duur, bijna nooit stuk en iets zuiniger. | 18 | Professionele apparatuur |
+| Bewaking van apparatuur | Sensoren die waarschuwen voordat iets stukgaat. | 10 | Automatisch omschakelen |
+| Zuinig met stroom | Instellingen, tijdschakelaars en slimmer koelen. Je stroom kost 15% minder. | 11 | Tweedehands apparatuur |
+| Slimme koeling | Sensoren en een slimme thermostaat koelen alleen waar het nodig is. | 9 | Zuinig met stroom |
+| Zonnepanelen | Panelen op het dak die een deel van je stroomrekening overnemen. | 13 | Zuinig met stroom |
+| Grote thuisbatterij | Houdt het station urenlang in de lucht als de stroom uitvalt. | 12 | Zonnepanelen |
+
+### Antennes en internet
+
+| Onderzoek | Wat het mogelijk maakt | Dagen | Eerst nodig |
+|---|---|---|---|
+| Wifi en internet delen | Wifi in het hele gebouw. Je kunt ook het internet van een buur delen. | 5 | - |
+| Mobiel internet (4G) | Een router met een simkaart, als hoofdverbinding of als reserve. | 7 | Wifi en internet delen |
+| Satellietinternet | Een schotel op het dak die overal werkt, ook waar geen kabel komt. | 11 | Mobiel internet (4G) |
+| Slim netwerk tussen locaties (SD-WAN) | Koppelt je studio, antenneplekken en mobiele studio, en kiest meteen een andere verbinding als er één uitvalt. | 13 | Mobiel internet (4G) |
+| Zenders gelijk laten lopen (MPX) | Eén signaal voor alle antennes, precies tegelijk. Dan helpen ze elkaar in plaats van elkaar te storen. | 12 | - |
+| Steunzenders | Een kleine en goedkope zender die een gat achter duinen of flats vult. | 7 | Zenders gelijk laten lopen (MPX) |
+| Betere antennes | Vier antennes boven elkaar, en een paneel dat scherp richt. | 14 | Zenders gelijk laten lopen (MPX) |
+| Meer in de mast | Een mast kan meer dragen dan een antenne: een weerstation, of een camera over de streek. | 6 | Zenders gelijk laten lopen (MPX) |
+| Locatieset | Stuur het geluid vanaf elke plek in de streek naar je mast, zonder internet. | 11 | Meer in de mast |
+
+### Ontwikkeling
+
+| Onderzoek | Wat het mogelijk maakt | Dagen | Eerst nodig |
+|---|---|---|---|
+| Vibecoding | Beschrijf wat je wilt en laat AI het programma schrijven. Snel, maar nooit zonder fouten. | 5 | - |
+| Testen en onderhoud | Vind de fouten in je eigen software voordat je luisteraars dat doen. | 5 | Vibecoding |
+| Softwarewinkel | Bied je eigen programma's aan andere omroepen aan, voor één prijs. | 9 | Testen en onderhoud |
+| Ontwikkelteam | Mensen die de hele dag software maken. Elke ontwikkelaar kan aan een eigen programma werken. | 7 | Vibecoding |
+| Software voor radio | Maak je eigen playout voor radio, en programma's voor opnemen en reclame. | 8 | Vibecoding |
+| Software voor de redactie | Maak je eigen programma waarin de redactie schrijft en publiceert. | 7 | Vibecoding, Redactie |
+| Software voor televisie | Maak je eigen playout voor televisie, en titels en beelden op het scherm. | 12 | Software voor radio, Cameraset |
+| Abonnementen | Omroepen betalen elke maand een klein bedrag in plaats van één keer een groot bedrag. | 7 | Softwarewinkel |
+| Updates en klantenservice | Klanten krijgen updates en kunnen om hulp vragen. Ze blijven langer en vertellen het door. | 7 | Softwarewinkel |
+
+### AI
+
 | Onderzoek | Wat het mogelijk maakt | Kosten | Dagen | Eerst nodig |
 |---|---|---|---|---|
-| Digitaal mengen | Een paneel dat opdrachten naar een audiokern stuurt, zodat één tafel veel meer kan. | € 900 | 12 | - |
-| Serverrekken | Echte 19-inchservers in plaats van losse computers. Je kiest hoe groot ze zijn en welke afdeling ze gebruikt. | € 2.200 | 25 | Digitaal mengen |
-| Virtuele machines | Eén server doet meerdere taken tegelijk, zodat geen kern stilstaat. | € 4.200 | 40 | Serverrekken |
-| Je eigen cloud | Alle servers vormen samen één geheel. Je maakt virtuele machines, en valt een server uit, dan verhuizen ze naar een andere. | € 8.500 | 60 | Virtuele machines |
-| Audio over het netwerk | Al het geluid loopt over het netwerk. Losse voorversterkers en versterkers per studio zijn dan niet meer nodig. | € 3.600 | 35 | Digitaal mengen |
-| Automatisch omschakelen | Valt er iets uit, dan neemt de reserve het vanzelf en veel sneller over. | € 1.500 | 18 | - |
-| Beheer op afstand | Je technicus lost veel storingen vanuit huis op, ook midden in de nacht. | € 2.600 | 28 | Automatisch omschakelen |
-| Noodstroom | Een aggregaat houdt je station in de lucht bij een lange stroomstoring. | € 1.800 | 20 | - |
-| Beveiliging en back-ups | Een firewall, snelle updates en dagelijkse back-ups. Nodig zodra je meer online doet. | € 1.600 | 20 | - |
+| AI voor muziek | Kiest muziek die past bij het moment van de dag en bij je luisteraars. | € 1.200 | 12 | Vibecoding |
+| Regels en label voor AI | Vertel eerlijk wanneer iets door AI is gemaakt. Je luisteraars houden veel meer vertrouwen in je. | € 0 | 6 | AI voor muziek |
+| AI-stemmen | Stemmen voor reclame en aankondigingen. | € 1.500 | 12 | AI voor muziek |
+| AI-radioshows | Een verzonnen presentator voor de uren dat er niemand in de studio is. | € 3.200 | 17 | AI-stemmen |
+| AI op de redactie | Schrijft eerste versies en vindt verhalen in lange stukken. Je redacteuren controleren alles. | € 2.400 | 15 | AI voor muziek, Redactie |
+| AI-technicus | Ziet problemen aankomen, en vertelt je technicus wat er moet gebeuren. | € 2.800 | 15 | AI voor muziek, Beheer op afstand |
+| Eigen AI-servers | Laat AI draaien in je eigen technische ruimte. Heel duur en het kost veel stroom, maar zonder aanbieder. | € 4.000 | 16 | AI voor muziek, Serverrekken |
+| AI ontwerpt je zender | De complete vormgeving van je tv-zender: logo's, kleuren, titels en trailers. | € 3.000 | 15 | AI voor muziek, Cameraset |
+| AI-televisieprogramma's | Monteert, voegt beelden toe en maakt hele programma's. | € 6.500 | 23 | AI ontwerpt je zender |
 
 ### Radio
 
-| Onderzoek | Wat het mogelijk maakt | Kosten | Dagen | Eerst nodig |
-|---|---|---|---|---|
-| Akoestische panelen | Panelen aan de muur halen de galm uit de studio. | € 500 | 8 | - |
-| Podcasts | Gesprekken die mensen beluisteren wanneer ze willen, met een eigen tafel. | € 1.300 | 18 | Akoestische panelen |
-| Slimme nachtmuziek | De uitzendcomputer kiest muziek die past bij het uur en je publiek, ook zonder presentator. | € 900 | 14 | - |
-| Radio op locatie | Uitzenden van buiten de deur: wedstrijden, festivals en een mobiele studio op wielen. | € 1.600 | 20 | - |
-| Internetstream | Luisteraars op de telefoon en de computer, ook ver buiten het bereik van je antenne. | € 1.400 | 18 | - |
-| Digitale radio (DAB+) | Helder geluid in elke nieuwe auto. Je huurt een plek op het regionale netwerk. | € 5.200 | 45 | Internetstream |
+| Onderzoek | Wat het mogelijk maakt | Dagen | Eerst nodig |
+|---|---|---|---|
+| Akoestische panelen | Panelen aan de muur halen de galm uit de studio. | 4 | - |
+| Podcasts | Gesprekken die mensen beluisteren wanneer ze willen, met een eigen tafel. | 8 | Akoestische panelen |
+| Visual radio | Een camera in de studio, zodat mensen de radio op hun scherm kunnen bekijken. | 9 | Internetstream |
+| Slimme nachtmuziek | De uitzendcomputer kiest muziek die past bij het uur en je publiek, ook zonder presentator. | 6 | - |
+| Bellers in de uitzending | Luisteraars bellen de studio en praten mee in je shows. Nodig: een telefoon aan de radiotafel. | 4 | - |
+| Verzoekplaten | Luisteraars vragen een plaat aan, en de presentator draait hem met een verhaal erbij. | 4 | Bellers in de uitzending |
+| Eigen hitlijst | Een wekelijkse hitlijst waar luisteraars op stemmen. Vooral jongeren vinden dat leuk. | 6 | Verzoekplaten |
+| Vertragingsknop | De uitzending gaat een paar seconden later de lucht in, zodat je een grof woord er op tijd uit haalt. | 5 | Bellers in de uitzending |
+| Radio op locatie | Uitzenden van buiten de deur: wedstrijden, festivals en een mobiele studio op wielen. | 9 | - |
+| Internetstream | Luisteraars op de telefoon en de computer, ook ver buiten het bereik van je antenne. | 8 | - |
+| Digitale radio (DAB+) | Helder geluid in elke nieuwe auto. Je huurt een plek op het regionale netwerk. | 18 | Internetstream |
 
 ### Redactie en online
 
-| Onderzoek | Wat het mogelijk maakt | Kosten | Dagen | Eerst nodig |
-|---|---|---|---|---|
-| Redactie | Redactietafels, redacteuren en elk uur een nieuwsbulletin. | € 700 | 10 | - |
-| Nieuwswebsite | Lokaal nieuws dat mensen de hele dag lezen, met reclame ernaast. | € 1.500 | 20 | Redactie |
-| Sociale media | Korte filmpjes en berichten. Het levert weinig op, maar jongeren leren je kennen. | € 1.200 | 16 | Nieuwswebsite |
-| Je eigen app | Luisteren, lezen en een bericht naar de studio sturen in één app. | € 3.800 | 36 | Nieuwswebsite, Internetstream |
-| Nieuwsmeldingen | Een melding op de telefoon als er iets gebeurt. Mensen komen vaker bij je terug. | € 2.200 | 26 | Je eigen app |
+| Onderzoek | Wat het mogelijk maakt | Dagen | Eerst nodig |
+|---|---|---|---|
+| Redactie | Redactietafels, redacteuren en elk uur een nieuwsbulletin. | 5 | - |
+| Nieuwswebsite | Lokaal nieuws dat mensen de hele dag lezen, met reclame ernaast. | 9 | Redactie |
+| Sociale media | Korte filmpjes en berichten. Het levert weinig op, maar jongeren leren je kennen. | 7 | Nieuwswebsite |
+| Je eigen app | Bedenk wat de app moet kunnen. Daarna maak je hem zelf, of bestel je hem bij een bedrijf. | 5 | Nieuwswebsite, Internetstream |
+| Nieuwsmeldingen | Een melding op de telefoon als er iets gebeurt. Mensen komen vaker bij je terug. | 13 | Je eigen app |
+| Tiplijn | Inwoners sturen tips en foto's in. Meer verhalen, maar niet alles klopt. | 6 | Redactie |
+| Nieuwsagenda | De redactie plant vooruit, zodat elke redacteur meer doet op een dag. | 5 | Redactie |
+| Hulpdiensten volgen | Je hoort als een van de eersten van een brand of ongeluk, en mensen zijn beter op de hoogte bij nood. | 8 | Redactie |
+| Persbureau | Een abonnement op kant-en-klaar nieuws. Dat helpt vooral een kleine redactie. | 7 | Redactie |
+| Correspondenten | Vrijwilligers in andere plaatsen die je het nieuws uit hun eigen straat sturen. | 11 | Tiplijn |
+| Feiten controleren | Twee mensen bekijken elk verhaal. De kans dat een verhaal niet klopt, is nog maar de helft. | 10 | Nieuwsagenda |
+| Sportredactie | Uitslagen en verslagen van alle clubs. In het weekend luisteren er meer mensen. | 8 | Nieuwsagenda |
+| Mobiel verslaggeven | Een telefoon, een microfoon en een handgreep: redacteuren sturen geluid en beeld vanaf de plek zelf. | 10 | Hulpdiensten volgen |
+| Nieuwsbrief | Elke ochtend het nieuws in de mailbox. Vooral oudere lezers vinden dat fijn. | 7 | Nieuwswebsite |
+| Open data | Haal verhalen uit de openbare cijfers van de gemeente. Beter nieuws online, en sneller onderzoek. | 13 | Feiten controleren |
+| Onderzoeksjournalistiek | Eén redacteur werkt wekenlang aan één groot verhaal. Dat kan je beroemd maken, of een wethouder boos. | 16 | Feiten controleren, Tiplijn |
+| Verkiezingen en liveblog | Volg groot nieuws van minuut tot minuut op je website, en breng de uitslagen op de verkiezingsavond in maart. | 14 | Nieuwswebsite, Nieuwsagenda |
 
 ### Televisie
 
-| Onderzoek | Wat het mogelijk maakt | Kosten | Dagen | Eerst nodig |
-|---|---|---|---|---|
-| Tekstnieuws | Nieuwspagina's die dag en nacht te zien zijn op de lokale televisie. | € 1.700 | 20 | Redactie |
-| Cameraset | Camerasets om buiten te filmen, en een eigen zender op de kabel. | € 4.800 | 50 | Tekstnieuws |
-| Videomontage | Een montageruimte waarin videomonteurs veel meer reportages af krijgen. | € 4.600 | 60 | Cameraset |
-| Televisiestudio | Een studio met een decor en een regiekamer, voor programma's met een presentator. | € 8.800 | 110 | Videomontage |
-| Raad op televisie | Camera's in de raadzaal, zodat inwoners thuis kunnen meekijken. | € 5.200 | 60 | Cameraset |
-| Reportagewagen | Een wagen die vanaf elke plek live beeld stuurt, voor wedstrijden, concerten en andere grote opdrachten. | € 4.200 | 65 | Cameraset, Radio op locatie |
-| Uitzending en archief | De zender draait dag en nacht vanzelf en bewaart programma's om ze te herhalen. | € 5.400 | 75 | Videomontage |
-| Automatische ondertiteling | Een computer schrijft elk woord mee, en dat vinden vooral oudere kijkers fijn. | € 3.200 | 50 | Uitzending en archief |
-| Robotcamera's | Camera's die vanzelf bewegen, zodat je camera-operators naar buiten kunnen om te filmen. | € 7.600 | 95 | Televisiestudio |
+| Onderzoek | Wat het mogelijk maakt | Dagen | Eerst nodig |
+|---|---|---|---|
+| Tekstnieuws | Nieuwspagina's die dag en nacht te zien zijn op de lokale televisie. | 11 | Redactie |
+| Cameraset | Camerasets om buiten te filmen, en een eigen zender op de kabel. | 20 | Tekstnieuws |
+| Videomontage | Een montageruimte waarin videomonteurs veel meer reportages af krijgen. | 26 | Cameraset |
+| Televisiestudio | Een studio met een decor en een regiekamer, voor programma's met een presentator. | 41 | Videomontage |
+| Raad op televisie | Camera's in de raadzaal, zodat inwoners thuis kunnen meekijken. | 23 | Cameraset |
+| Reportagewagen | Een wagen die vanaf elke plek live beeld stuurt, voor wedstrijden, concerten en andere grote opdrachten. | 28 | Cameraset, Radio op locatie |
+| Uitzending en archief | De zender draait dag en nacht vanzelf en bewaart programma's om ze te herhalen. | 31 | Videomontage |
+| Automatische ondertiteling | Een computer schrijft elk woord mee, en dat vinden vooral oudere kijkers fijn. | 21 | Uitzending en archief |
+| Robotcamera's | Camera's die vanzelf bewegen, zodat je camera-operators naar buiten kunnen om te filmen. | 30 | Televisiestudio |
+
+### Organisatie
+
+| Onderzoek | Wat het mogelijk maakt | Dagen | Eerst nodig |
+|---|---|---|---|
+| Commercieel werk | Iemand die reclame verkoopt, en sponsors die een afspraak met je maken. | 5 | - |
+| Verkoopteam | Verkopers die elkaar helpen. Elke extra verkoper levert meer op, en er is plek voor één sponsor meer. | 12 | Commercieel werk |
+| Eigen evenementen | Een luisteraarsdag en een benefietavond. Ze leveren geld op en maken je bekend. | 10 | Commercieel werk |
+| Concurrentie volgen | Weet wanneer een concurrent iets gaat doen, en heb een beter antwoord klaar. | 7 | Commercieel werk |
+| Marketing | Campagnes met flyers, op bussen en in de hele regio, zodat meer mensen je kennen. | 8 | Commercieel werk |
+| Publiek of commercieel | Kies wat voor station je bent. Dat verandert wat adverteerders, de gemeente en donateurs je geven. | 13 | Commercieel werk |
+| Mensen in dienst | Contracten en salarissen. Betaalde mensen maken langere programma's en zijn bijna nooit afwezig. | 5 | - |
+| Managers | Mensen die anderen leiden. Je team kan groter worden, is blijer en heeft onderzoek eerder af. | 14 | Mensen in dienst |
+| Vrijwilligersbeleid | Vrijwilligersovereenkomsten, duidelijke afspraken en goede koffie. Vrijwilligers zijn blijer, minder vaak afwezig, en er blijven er meer na een fusie. | 6 | - |
+| Opleiding | Cursussen die mensen beter maken in hun eigen werk. | 8 | Vrijwilligersbeleid |
+| Allround opleiden | Mensen kunnen ook iets leren buiten hun eigen werk. | 14 | Opleiding |
+| Koffiebeleid | Goede koffie, gratis voor iedereen. Koffieautomaten doen meer voor de sfeer, en je kunt een koffiebar bouwen. | 4 | Vrijwilligersbeleid |
+| Flexwerken | Niemand heeft meer een vaste plek: vrijwilligers nemen een laptop mee en gaan zitten waar het kan. Voor flexplekken en kluisjes. | 5 | Vrijwilligersbeleid, Wifi en internet delen |
+| Donateurs | Luisteraars die elke maand een klein bedrag geven, omdat ze willen dat het station blijft. | 10 | Vrijwilligersbeleid |
+| Fondsen en subsidies | Schrijf een plan en vraag geld bij een fonds. Hoe meer je voor de gemeente doet, hoe groter je kans. | 8 | - |
+| Samenwerken | Afspraken met andere stations over het delen van nieuws en programma's. De eerste stap naar één station voor de regio. | 9 | Fondsen en subsidies |
+| Buiten de IJmond | Praat met de stations rond de IJmond, stap voor stap tot aan Haarlem en Alkmaar. | 11 | Samenwerken |
+| Programmaraad (PBO) | Mensen uit de gemeente die controleren of je programma's bij iedereen passen. De gemeente beoordeelt je beter, en fondsen zeggen vaker ja. | 13 | Samenwerken |
 
 ## 12. Redactie en online kanalen
 
@@ -335,6 +476,10 @@ Onderzoek *Redactie*, maak de ruimte, zet er redactietafels neer en neem redacte
 | Digitale radio (DAB+) | Bijna de hele regio in één keer | Een DAB+-encoder en een vast bedrag per maand |
 | Podcasts | Weinig luisteraars, goedbetaalde reclame | Een podcasttafel en montage |
 | Televisie | Kijkers en meer subsidie | Zie hoofdstuk 14 |
+
+**Verhalen.** Af en toe gebeurt er iets en beslis jij: meteen brengen, eerst controleren of laten liggen. Snel zijn levert meer luisteraars op, een fout kost vertrouwen. Met een tiplijn, de hulpdiensten, een persbureau en correspondenten in andere plaatsen hoor je meer. Je beste redacteur kan ook wekenlang aan één groot onderzoek werken.
+
+![Een verhaal dat om een beslissing vraagt](images/nl/story.webp)
 
 ## 13. Noodsituaties, stroomstoringen en hacks
 
@@ -387,7 +532,7 @@ Een presentator kan hoogstens drie televisieprogramma's hebben en kan niet tegel
 - in elke gemeente te horen voor 75% van de mensen
 - goede nieuwsbulletins (50%)
 - vier goede tv-programma's
-- 24.000 kijkers per week
+- 33.000 kijkers per week
 - raadsvergaderingen op televisie
 - 93% van de tijd in de lucht
 - 60% naamsbekendheid
@@ -398,7 +543,7 @@ De eisen worden elk jaar in december gecontroleerd. Na een waarschuwing kun je d
 
 ## 15. Verhuizen, bouwen en fuseren
 
-Op de kaart vind je bij *Panden* andere gebouwen. Je kunt huren, of kopen met 20% van de prijs nu en een lening voor de rest. Drie grote panden passen bij een station dat gegroeid is: het oude douanekantoor, de voormalige drukkerij en het oude raadhuis.
+Op de kaart vind je bij *Panden* andere gebouwen. Je kunt huren, of kopen met 20% van de prijs nu en een lening voor de rest. Vier grote panden passen bij een station dat gegroeid is: het oude douanekantoor, de voormalige drukkerij, het oude raadhuis en een verdieping aan de Handelskade.
 
 ![Het oude douanekantoor in de avond](images/station/evening.webp)
 
@@ -416,11 +561,15 @@ Op de kaart vind je bij *Panden* andere gebouwen. Je kunt huren, of kopen met 20
 
 ![Een fusie voorbereiden](images/nl/merger.webp)
 
+**Buiten de IJmond.** De kaart loopt van Haarlem tot Alkmaar. Met een afspraak mag je ook antennes plaatsen in de gemeentes eromheen, zoals Uitgeest, Castricum en Bloemendaal, en kunnen de mensen daar luisteraars worden.
+
+![Andere stations op de kaart](images/nl/neighbours.webp)
+
 ## 16. Doelen
 
 ![Je volgende doel](images/nl/goals.webp)
 
-Er zijn 32 doelen, van je eerste studio inrichten tot de regionale vergunning. Veel doelen geven een bonus. Je volgende doel staat altijd linksonder, met een knop naar het juiste scherm. Je mag ze ook overslaan en je eigen weg gaan.
+Er zijn 39 doelen, van je eerste studio inrichten tot de regionale vergunning. Veel doelen geven een bonus. Je volgende doel staat altijd linksonder, met een knop naar het juiste scherm. Je mag ze ook overslaan en je eigen weg gaan.
 
 ## 17. Opslaan, opties en updates
 
