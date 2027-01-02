@@ -1,29 +1,29 @@
-MEUCIQC/GI5Y/Hc3a1dkBtTEdHORvpCaQ7SMThrdsUBzWNSwHQIgUWky0aHXY14LR1y9ph+8lYxO6yEujZ8uiHNHaTNHA9k=
+MEUCIQCp9AXfgggJlGnr3fajuPQxOiCsCXJgxFJebDu08GcOAQIgVHRIuQLRmJHiefKvgJzxJlSAc2yCzpPwCxoavtEN2CU=
 {
   "game": "airwave-architect",
   "channel": "test",
-  "version": "0.7.0-test.1",
-  "serial": 1798830271,
-  "date": "2027-01-01",
-  "file": "AirwaveArchitect-0.7.0-test.1-Setup.exe",
-  "size": 426880876,
-  "sha256": "1bf785a69cf9b5ee083518f14e45b85e15630cc748187fe17dc07c43b485dc57",
+  "version": "0.8.0-test.1",
+  "serial": 1798892565,
+  "date": "2027-01-02",
+  "file": "AirwaveArchitect-0.8.0-test.1-Setup.exe",
+  "size": 461477807,
+  "sha256": "0a78ce572442b9093ecb67c3e0b31234c2f1a6e11a67cfe965bd0d5ede33a855",
   "notes": {
     "en": [
-      "A rival: once enough people listen, Vuurbaak FM starts. It wants your listeners, your sponsor and your best presenter. Fight back, or take it over.",
-      "Callers on the air, request records and your own weekly chart.",
-      "Much more research, also for the organisation, network, newsroom, AI and your own software. Research now costs time and hardly any money.",
-      "A real map from Haarlem to Alkmaar, more places to start, working together with other stations and one joint regional station.",
-      "More floors with stairs and a lift, rooms without walls, flex desks and many new own models.",
-      "Real-time speed: a minute in the game takes a minute. Lists stay open while the days fly by. Older saves keep working."
+      "The seasons: autumn leaves, snow, rain, heatwaves and long summer evenings outside, and a calendar that shows when people listen, when businesses advertise and which assignments can start.",
+      "New assignments for their own time of the year, such as the New Year's dive, King's Day, a beach studio and the favourite records of the year.",
+      "People with a story: everybody has a past, a hobby and a dream. Friends, quarrels, interns, jubilees and presenters who get too popular; you choose what to do.",
+      "The Golden Wave: enter for two of six prizes from September and hear in November what the jury thinks.",
+      "Seven scenarios in the main menu, such as saving a bankrupt station within a year, with bronze, silver and gold medals.",
+      "Twenty new own models, from a golden trophy to a snowman with headphones. Older saves keep working."
     ],
     "nl": [
-      "Een concurrent: zodra genoeg mensen luisteren begint Vuurbaak FM. Die wil je luisteraars, je sponsor en je beste presentator. Vecht terug, of neem hem over.",
-      "Bellers in de uitzending, verzoekplaten en een eigen wekelijkse hitlijst.",
-      "Veel meer onderzoek, ook voor organisatie, netwerk, redactie, AI en eigen software. Onderzoek kost nu tijd en bijna geen geld meer.",
-      "Een echte kaart van Haarlem tot Alkmaar, meer plekken om te beginnen, samenwerken met andere zenders en samen één streekomroep.",
-      "Meer verdiepingen met trappen en een lift, ruimtes zonder muren, flexplekken en veel nieuwe eigen modellen.",
-      "Echte tijd als snelheid: een minuut in het spel duurt een minuut. Keuzelijsten blijven open terwijl de dagen voorbijvliegen. Oudere saves blijven werken."
+      "De seizoenen: herfstblad, sneeuw, regen, hittegolven en lange zomeravonden buiten, en een kalender die laat zien wanneer mensen luisteren, wanneer winkels adverteren en welke opdrachten kunnen beginnen.",
+      "Nieuwe opdrachten voor hun eigen tijd van het jaar, zoals de nieuwjaarsduik, Koningsdag, een strandstudio en de favoriete platen van het jaar.",
+      "Mensen met een verhaal: iedereen heeft een verleden, een hobby en een droom. Vrienden, ruzies, stagiairs, jubilea en presentatoren die te populair worden; jij kiest wat je doet.",
+      "De Gouden Golf: schrijf je vanaf september in voor twee van de zes prijzen en hoor in november wat de jury vindt.",
+      "Zeven scenario's in het hoofdmenu, zoals een failliete zender redden binnen een jaar, met bronzen, zilveren en gouden medailles.",
+      "Twintig nieuwe eigen modellen, van een gouden trofee tot een sneeuwpop met koptelefoon. Oude savegames blijven werken."
     ]
   }
 }
