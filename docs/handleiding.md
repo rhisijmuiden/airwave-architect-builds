@@ -2,7 +2,7 @@
 
 [English version](manual.md) · [Terug naar het overzicht](overzicht.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-Deze handleiding hoort bij testversie 0.7.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
+Deze handleiding hoort bij testversie 0.8.0-test.1. Prijzen, tijden en eisen kunnen in latere versies nog veranderen. De afbeeldingen komen uit het spel zelf.
 
 **In deze handleiding**
 
@@ -280,6 +280,20 @@ Vrijwilligers kosten niets. Betaalde mensen krijgen elke maand salaris en kunnen
 
 Wie je kunt aannemen groeit met je onderzoek mee: eerst vrijwilligers, daarna betaalde mensen, advertentieverkoop en managers. Op het scherm *Organisatie* vind je cursussen, campagnes, fondsen, donateurs en de keuze tussen een publieke omroep en een commercieel station.
 
+**Mensen met een verhaal.** Kies *Verhaal* bij iemand om te zien wat die hiervoor deed, waar die van houdt en waar die van droomt. Er staat ook bij hoe je de droom laat uitkomen. Een droom die uitkomt houdt de stemming een beetje beter.
+
+![Het verhaal van een teamlid](images/nl/story-team.webp)
+
+- **Bekendheid.** Presentatoren met veel luisteraars worden bekend en trekken meer luisteraars. Boven 55% kan het naar hun hoofd stijgen.
+- **Vrienden en ruzies.** Sommige mensen worden vrienden, anderen krijgen ruzie. Een etentje voor twee helpt.
+- **Gebeurtenissen.** Een jubileum, een stagiair, een vermoeide collega of een blunder in de uitzending: bij *Team* staat dan een uitroepteken en je hebt een paar dagen om te kiezen. Het spel stopt er niet voor.
+
+### De Gouden Golf
+
+![De Gouden Golf](images/nl/awards.webp)
+
+Eens per jaar geeft de regio prijzen aan haar zenders. Vanaf september schrijf je je in op het scherm *Organisatie*, voor hooguit twee van de zes prijzen en voor € 150 per prijs. Bij elke prijs zie je je kans om te winnen. De uitreiking is op 20 november. Winnen levert € 1.500, naamsbekendheid, vertrouwen en een trots team op, en de trofee komt op je prijzenkast te staan.
+
 ## 9. Geld, sponsors en subsidie
 
 ![Waar het geld heen gaat](images/nl/money.webp)
@@ -312,8 +326,22 @@ Werk buiten het station levert geld op en maakt je bekender. De mensen die meega
 | Verkiezingsavond | Maart | Presentator, camera-operator, redacteur, tv-studio | € 400 | € 900 tot € 2.200 |
 | Luisteraarsdag | Hele jaar | Presentator, advertentieverkoop | € 900 | € 700 tot € 2.600 |
 | Benefietavond | Hele jaar | Presentator, technicus, advertentieverkoop | € 1.500 | € 1.400 tot € 5.200 |
+| Nieuwjaarsduik | Januari | Redacteur, technicus | € 120 | € 150 tot € 800 |
+| Koningsdag | April | Presentator, technicus | € 250 | € 250 tot € 1.300 |
+| Strandstudio | Juni tot en met augustus | Presentator, technicus, advertentieverkoop, mobiele studio | € 650 | € 500 tot € 2.600 |
+| Schoolradioweek | September en oktober | Presentator | € 100 | € 100 tot € 450 |
+| De favoriete platen van de regio | December | Presentator, technicus | € 300 | € 400 tot € 1.500 |
 
-De mobiele studio kost € 9.500. Alles behalve de dorpsmarkt vraagt eerst onderzoek.
+De mobiele studio kost € 9.500. Alles behalve de dorpsmarkt, Koningsdag en de schoolradioweek vraagt eerst onderzoek.
+
+**Het jaar.** De kalender bovenaan dit scherm laat per maand zien hoeveel mensen luisteren en hoeveel winkels adverteren, en wanneer een opdracht kan beginnen. In november en december wordt het meest geluisterd. Aan zee is de zomer drukker. Af en toe is het een paar dagen bijzonder weer:
+
+| Weer | Wanneer | Wat het doet |
+|---|---|---|
+| Hittegolf | Juni tot en met augustus | Winkels adverteren meer, mensen luisteren minder en apparatuur gaat eerder stuk |
+| Sneeuw | December tot en met februari | Meer mensen luisteren, en een deel van je team komt er niet doorheen |
+| Regendagen | September tot en met november | Meer mensen luisteren, en opdrachten buiten worden nat |
+| Zonnige dagen | April, mei en september | Mooi weer voor opdrachten buiten, en winkels adverteren iets meer |
 
 ## 11. Onderzoek
 
@@ -454,6 +482,7 @@ Er zijn acht richtingen, en in elke richting loopt één onderzoek tegelijk. Men
 | Opleiding | Cursussen die mensen beter maken in hun eigen werk. | 8 | Vrijwilligersbeleid |
 | Allround opleiden | Mensen kunnen ook iets leren buiten hun eigen werk. | 14 | Opleiding |
 | Koffiebeleid | Goede koffie, gratis voor iedereen. Koffieautomaten doen meer voor de sfeer, en je kunt een koffiebar bouwen. | 4 | Vrijwilligersbeleid |
+| Vertrouwenspersoon | Iemand bij wie het team terechtkan. Wat je voor je mensen kiest, gaat minder vaak mis. | 7 | Vrijwilligersbeleid |
 | Flexwerken | Niemand heeft meer een vaste plek: vrijwilligers nemen een laptop mee en gaan zitten waar het kan. Voor flexplekken en kluisjes. | 5 | Vrijwilligersbeleid, Wifi en internet delen |
 | Donateurs | Luisteraars die elke maand een klein bedrag geven, omdat ze willen dat het station blijft. | 10 | Vrijwilligersbeleid |
 | Fondsen en subsidies | Schrijf een plan en vraag geld bij een fonds. Hoe meer je voor de gemeente doet, hoe groter je kans. | 8 | - |
@@ -569,7 +598,23 @@ Op de kaart vind je bij *Panden* andere gebouwen. Je kunt huren, of kopen met 20
 
 ![Je volgende doel](images/nl/goals.webp)
 
-Er zijn 39 doelen, van je eerste studio inrichten tot de regionale vergunning. Veel doelen geven een bonus. Je volgende doel staat altijd linksonder, met een knop naar het juiste scherm. Je mag ze ook overslaan en je eigen weg gaan.
+Er zijn 42 doelen, van je eerste studio inrichten tot de regionale vergunning. Veel doelen geven een bonus. Je volgende doel staat altijd linksonder, met een knop naar het juiste scherm. Je mag ze ook overslaan en je eigen weg gaan.
+
+**Scenario's.** Kies *Scenario's* in het hoofdmenu voor een station in een bijzondere situatie, met een paar doelen en een laatste dag.
+
+![De scenario's](images/nl/scenarios.webp)
+
+| Scenario | Tijd | Doelen |
+|---|---|---|
+| Red de failliete zender | 12 maanden | Geld op de bank: € 9.000; Luisteraars: 2.500; Gemiddelde stemming van het team: 55% |
+| Een zomer aan zee | 5 maanden | Naamsbekendheid: 32%; Opdrachten afgerond: 5 |
+| Alleen vrijwilligers | 18 maanden | Luisteraars: 3.500; Mensen in het team: 9 |
+| Twee zenders, één regio | 24 maanden | Kracht van de concurrent, hooguit: 20% |
+| De rampenzender | 12 maanden | Noodsituaties uitgezonden: 4; Vertrouwen: 85% |
+| Televisie vanuit het niets | 30 maanden | Kijkers: 2.500 |
+| Op weg naar de Gouden Golf | 23 maanden | Gouden Golven gewonnen: 1; Maanden met winst: 6 |
+
+Haal je alle doelen binnen 60% van de tijd, dan krijg je goud. Binnen 80% is zilver, en voor de laatste dag is brons. Als de tijd om is kun je gewoon verder spelen met het station.
 
 ## 17. Opslaan, opties en updates
 

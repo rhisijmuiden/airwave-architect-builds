@@ -20,9 +20,10 @@ Build and run your own local radio and television station by the sea. You start 
 | ![The newsroom](docs/images/en/newsroom.webp) | **Bring the news.** A newsroom, a website, social media, an app, podcasts, an internet stream and digital radio. |
 | ![A power cut and a hack](docs/images/en/emergency.webp) | **Stay on the air.** Storms, fires, high water, power cuts and hackers: that is when people need you most. |
 | ![The TV studio](docs/images/station/tv-studio.webp) | **Start television.** Film reports, build a TV studio and a control room, broadcast council meetings and drive out with the van. |
+| ![Snow in December](docs/images/station/winter.webp) | **Live through the year.** Autumn leaves, snow and heatwaves, with assignments for every season. Your people have dreams and quarrels, and in November the region hands out the Golden Wave. |
 | ![A merger](docs/images/en/merger.webp) | **Grow.** Buy a building or have your own built, work together with other stations and merge, up to the licence for the whole region. |
 
-There are also assignments outside the station, sponsors and subsidy, and 39 goals that show you the way. Choose from four levels of difficulty, or play in creative mode, where money plays no role.
+There are also assignments outside the station, sponsors and subsidy, and 42 goals that show you the way. Seven scenarios give you a deadline, such as saving a bankrupt station within a year. Choose from four levels of difficulty, or play in creative mode, where money plays no role.
 
 **[Read the full manual](docs/manual.md)**, with the first steps, all keys, every research project and what to do when something goes wrong.
 

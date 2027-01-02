@@ -20,9 +20,10 @@ Bouw en leid je eigen lokale radio- en televisiestation aan zee. Je begint in ee
 | ![De redactie](images/nl/newsroom.webp) | **Breng het nieuws.** Een redactie, een website, sociale media, een app, podcasts, een internetstream en digitale radio. |
 | ![Een stroomstoring en een hack](images/nl/emergency.webp) | **Blijf in de lucht.** Storm, brand, hoogwater, stroomstoringen en hackers: juist dan hebben mensen je nodig. |
 | ![De tv-studio](images/station/tv-studio.webp) | **Begin met televisie.** Film reportages, bouw een tv-studio en een regiekamer, zend raadsvergaderingen uit en ga op pad met de reportagewagen. |
+| ![Sneeuw in december](images/station/winter.webp) | **Beleef het hele jaar.** Herfstblad, sneeuw en hittegolven, met opdrachten voor elk seizoen. Je mensen hebben dromen en ruzies, en in november reikt de regio de Gouden Golf uit. |
 | ![Een fusie](images/nl/merger.webp) | **Groei.** Koop een pand of laat zelf bouwen, werk samen met andere stations en fuseer, tot en met de vergunning voor de hele regio. |
 
-Verder zijn er opdrachten buiten het station, sponsors en subsidie, en 39 doelen die je de weg wijzen. Kies uit vier moeilijkheidsgraden, of speel creatief, waarbij geld geen rol speelt.
+Verder zijn er opdrachten buiten het station, sponsors en subsidie, en 42 doelen die je de weg wijzen. Zeven scenario's geven je een deadline, zoals een failliete zender redden binnen een jaar. Kies uit vier moeilijkheidsgraden, of speel creatief, waarbij geld geen rol speelt.
 
 **[Lees de volledige handleiding](handleiding.md)**, met de eerste stappen, alle toetsen, elk onderzoek en wat je doet als er iets misgaat.
 

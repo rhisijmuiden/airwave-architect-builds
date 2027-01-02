@@ -2,7 +2,7 @@
 
 [Nederlandse versie](handleiding.md) · [Back to the overview](../README.md) · [Downloads](https://github.com/rhisijmuiden/airwave-architect-builds/releases)
 
-This manual belongs to test version 0.7.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
+This manual belongs to test version 0.8.0-test.1. Prices, times and demands can still change in later versions. The pictures come from the game itself.
 
 **In this manual**
 
@@ -280,6 +280,20 @@ Volunteers cost nothing. Paid people get a salary every month and can do more.
 
 Who you can hire grows with your research: first volunteers, then paid people, ad sales and managers. On the *Organisation* screen you find courses, campaigns, funds, donors and the choice between a public and a commercial station.
 
+**People with a story.** Choose *Story* with a person to see what they did before, what they like and what they dream of. The story also says how to make the dream come true, and a dream that comes true keeps the mood a little better.
+
+![The story of a team member](images/en/story-team.webp)
+
+- **Fame.** Presenters with many listeners get famous and bring in more listeners. Above 55% it can go to their head.
+- **Friends and quarrels.** Some people become friends, others fall out. A dinner for two helps.
+- **Moments.** A jubilee, an intern, a tired colleague or a mistake on the air: the *Team* screen shows an exclamation mark, and you have some days to choose. The game does not stop for it.
+
+### The Golden Wave
+
+![The Golden Wave](images/en/awards.webp)
+
+Once a year the region gives prizes to its stations. From September you can enter on the *Organisation* screen, for at most two of the six prizes, at €150 each. You see your chance of winning with every prize. The winners are announced on 20 November. Winning brings €1,500, name recognition, trust and a proud team, and the trophy stands on your trophy cabinet.
+
 ## 9. Money, sponsors and subsidy
 
 ![Where the money goes](images/en/money.webp)
@@ -312,8 +326,22 @@ Work outside the station earns money and makes you better known. The people who 
 | Election night | March | Presenter, camera operator, reporter, TV studio | €400 | €900 to €2,200 |
 | Listeners' day | All year | Presenter, ad sales | €900 | €700 to €2,600 |
 | Benefit night | All year | Presenter, technician, ad sales | €1,500 | €1,400 to €5,200 |
+| New Year's dive | January | Reporter, technician | €120 | €150 to €800 |
+| King's Day | April | Presenter, technician | €250 | €250 to €1,300 |
+| Studio on the beach | June to August | Presenter, technician, ad sales, mobile studio | €650 | €500 to €2,600 |
+| School radio week | September and October | Presenter | €100 | €100 to €450 |
+| The region's favourite songs | December | Presenter, technician | €300 | €400 to €1,500 |
 
-The mobile studio costs €9,500. Everything except the village market needs research first.
+The mobile studio costs €9,500. Everything except the village market, King's Day and the school radio week needs research first.
+
+**The year.** The calendar at the top of this screen shows per month how much people listen and how much businesses advertise, and when an assignment can start. People listen most in November and December. By the sea the summer is busier. Now and then the weather turns special for some days:
+
+| Weather | When | What it does |
+|---|---|---|
+| Heat wave | June to August | Shops advertise more, people listen less and equipment breaks sooner |
+| Snow | December to February | More people listen, and some of your team cannot get here |
+| Rainy days | September to November | More people listen, and outdoor assignments get wet |
+| Sunny days | April, May and September | Good weather for assignments outside, and shops advertise a bit more |
 
 ## 11. Research
 
@@ -454,6 +482,7 @@ There are eight directions, and in each of them one project can run at a time. P
 | Training | Courses that make people better at their own work. | 8 | Volunteer policy |
 | All-round training | People can also learn something outside their own work. | 14 | Training |
 | Coffee policy | Good coffee, free for everybody. Every coffee machine does more for the mood, and you can build a coffee bar. | 4 | Volunteer policy |
+| Confidential adviser | Somebody the team can talk to. What you choose for your people goes wrong less often. | 7 | Volunteer policy |
 | Flexible working | Nobody has a fixed desk any more: volunteers bring a laptop and sit down where there is room. For flex desks and lockers. | 5 | Volunteer policy, Wifi and sharing internet |
 | Donors | Listeners who give a little every month, because they want the station to stay. | 10 | Volunteer policy |
 | Funds and grants | Write a plan and ask a fund for money. The more you do for the municipality, the better your chance. | 8 | - |
@@ -569,7 +598,23 @@ On the map, under *Premises*, you find other buildings. You can rent, or buy wit
 
 ![Your next goal](images/en/goals.webp)
 
-There are 39 goals, from furnishing your first studio to the regional licence. Many bring a bonus. Your next goal is always at the lower left, with a button that takes you to the right screen. You may also ignore them and go your own way.
+There are 42 goals, from furnishing your first studio to the regional licence. Many bring a bonus. Your next goal is always at the lower left, with a button that takes you to the right screen. You may also ignore them and go your own way.
+
+**Scenarios.** Choose *Scenarios* in the main menu for a station in a special situation, with a few goals and a last day.
+
+![The scenarios](images/en/scenarios.webp)
+
+| Scenario | Time | Goals |
+|---|---|---|
+| Save the bankrupt station | 12 months | Money in the bank: €9,000; Listeners: 2,500; Average mood of the team: 55% |
+| A summer by the sea | 5 months | Name recognition: 32%; Assignments finished: 5 |
+| Volunteers only | 18 months | Listeners: 3,500; People in the team: 9 |
+| Two stations, one region | 24 months | Strength of the rival, at most: 20% |
+| The emergency station | 12 months | Emergencies broadcast: 4; Trust: 85% |
+| Television from nothing | 30 months | Viewers: 2,500 |
+| On the way to the Golden Wave | 23 months | Golden Waves won: 1; Months with a profit: 6 |
+
+Reach all goals within 60% of the time for gold, within 80% for silver, and before the last day for bronze. When the time is over you can simply play on with the station.
 
 ## 17. Saving, options and updates
 
